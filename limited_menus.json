@@ -12,30 +12,6 @@
     "one_liner": "かつやの話題沸騰中の限定メニュー"
   },
   {
-    "id": "89841183b9bfa42a1556f2bee588dc09",
-    "shop": "かつや",
-    "name": "かつや流「洋風カツ丼」が誕生 でもナポリタンも目玉焼きも盛っちゃう「あいがけ洋風カツライス」発売 - おたくま経済新聞",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mdk5ncFRyODVqdTkxV1poci1PQThYRjN3bDFWWlRGQU8wY2EzSjZqTmFRYX",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5mdk5ncFRyODVqdTkxV1poci1PQThYRjN3bDFWWlRGQU8wY2EzSjZqTmFRYXhQUnhlQ2tYdWhJQ0dpbzNBY0ZxTFBYR0ZhQVdfd1RRT2c5Yw?oc=5",
-    "category": "don",
-    "published": "Wed, 04 Nov 2026 01:02:00 GMT",
-    "fetched_at": "2026-11-05T02:56:04.579829",
-    "menu_name": "あいがけ洋風カツライス",
-    "one_liner": "カツとナポリタンの贅沢な洋風盛り"
-  },
-  {
-    "id": "a5bb6f0f7d9619b1de6a68ecb480786b",
-    "shop": "富士そば",
-    "name": "名代富士そば公式通販 ジップアップパーカー＆コーチジャケット 秋冬ラインナップ登場 - ニコニコニュース",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFB2ZDFDNFUzLVQ1VWZ3Uk90cVktcTJMU1RDdGQtVHpYdjdaakVSU0YyMzZjaX",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2ZDFDNFUzLVQ1VWZ3Uk90cVktcTJMU1RDdGQtVHpYdjdaakVSU0YyMzZjaXdvQUJHSEpIU1ZOZDNaeW5xbUg4c3VqSjBXazVTVWtpVzFoTlhqcUVobUxfcHJxN1hIaXpiVXM3d0ZEMEQ0V2F4YkV3dlBlQQ?oc=5",
-    "category": "men",
-    "published": "Wed, 04 Nov 2026 01:06:30 GMT",
-    "fetched_at": "2026-11-05T02:56:18.772442",
-    "menu_name": "ジップアップパーカー＆コーチジャケット",
-    "one_liner": "富士そば公式の秋冬アパレル登場"
-  },
-  {
     "id": "17b618a2400079dc1cb3c0df23ba0ed1",
     "shop": "ピザーラ",
     "name": "人気サイドメニューが最大500円お得！ピザーラ『お得なスペシャルセット』 冬の新商品「カチョディップソース」付きセットも登場！選べる5種類を期間限定販売 - Infoseek",
@@ -250,18 +226,6 @@
     "fetched_at": "2026-11-06T02:55:36.109590",
     "menu_name": "新潟長岡の味",
     "one_liner": "新潟長岡の味が楽しめるお値打ちな新商品"
-  },
-  {
-    "id": "b04fb193cd5a885af3806439ffd4d572",
-    "shop": "はま寿司",
-    "name": "なか卯「天然いくら丼」発売、並盛の3倍のいくらを盛り付けた「豪快盛」も登場 - 食品産業新聞社ニュースWEB",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLTzRJS1FpVlhzUVB1R1hEZXI4cENNcDB3cm01Q1lxenZGNmFjcGF6bUE4M3",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLTzRJS1FpVlhzUVB1R1hEZXI4cENNcDB3cm01Q1lxenZGNmFjcGF6bUE4M3FvRUQwaVMydWMyUWc4MEY2c2YxS1JPUlpTOThlNUx2NA?oc=5",
-    "category": "sushi",
-    "published": "Wed, 04 Nov 2026 02:51:17 GMT",
-    "fetched_at": "2026-11-07T02:25:24.742119",
-    "menu_name": "天然いくら丼",
-    "one_liner": "贅沢な天然いくらを堪能できる一杯"
   },
   {
     "id": "0e6ed0d3cd22a3a72ec83b62a3704c4a",
@@ -3562,5 +3526,149 @@
     "fetched_at": "2026-12-04T11:20:36.718876",
     "menu_name": "電動スクーター「L-noa」",
     "one_liner": "航続距離155kmの電動スクーター"
+  },
+  {
+    "id": "fc6aeba027b8dc7e64f1f52077c4d87b",
+    "shop": "マクドナルド",
+    "name": "【きょうから】「マックフライポテト」M・Lサイズが250円、「炭酸ドリンク」S・Mサイズが150円 期間限定マクドナルド「トクニナルド」 - 山陽新聞",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zZXhSaHlpR1h1bFc5SzhBd2gtLTNicGpFODRmd1dDb3A5ckdqbDRMMXRPaX",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zZXhSaHlpR1h1bFc5SzhBd2gtLTNicGpFODRmd1dDb3A5ckdqbDRMMXRPaXRsSm9BT21HbC0yTXBaUExiNGFNdkkzakpsZEtZRUE?oc=5",
+    "category": "burger",
+    "published": "Wed, 02 Dec 2026 23:35:10 GMT",
+    "fetched_at": "2026-12-05T03:55:02.533038",
+    "menu_name": "マックフライポテト、炭酸ドリンク",
+    "one_liner": "ポテトとドリンクがお得な期間限定価格"
+  },
+  {
+    "id": "5ddb81932594910f421b6e8cf98569ee",
+    "shop": "マクドナルド",
+    "name": "「ポテト界の王者現る…」びっくりドンキー、“期間限定ポテト”が再登場「激ウマなので絶対に食べて」「レギュラーメニューにならないかな？」 - au Webポータル",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9ia3QyekIwOTFmVExUZTVsSmVGWUZ1T215YlNaclR5Mk5hNlA2dk1MWmxNaX",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ia3QyekIwOTFmVExUZTVsSmVGWUZ1T215YlNaclR5Mk5hNlA2dk1MWmxNaXIyZ1J6MC1rMUFpV0hpckwtaGZLLTFqRXFJVF9sdnhfcUFXbDZpbmFzSFdmVHp0WnVscFRKSllxRG5R?oc=5",
+    "category": "burger",
+    "published": "Fri, 04 Dec 2026 12:25:00 GMT",
+    "fetched_at": "2026-12-05T03:55:02.534576",
+    "menu_name": "期間限定ポテト",
+    "one_liner": "ポテト界の王者と称される激ウマメニュー"
+  },
+  {
+    "id": "77706505bb65a3d6a928f3c7ae8fbd5d",
+    "shop": "マクドナルド",
+    "name": "マクドナルドのハッピーセットにおさるのジョージとマイメロディ＆クロミが登場！第1弾のおもちゃが12月11日（金）より期間限定販売開始！ - 電撃ホビーウェブ",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BUFIzXzdUbXlPTlM1c2Nsd3p2QXZ4UW9hUkwtelRoSFVkQ0x6V3N5Y1BsTW",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BUFIzXzdUbXlPTlM1c2Nsd3p2QXZ4UW9hUkwtelRoSFVkQ0x6V3N5Y1BsTWlXc1hJTEdnWUEwc2lFRGdZS3VWWmszUzZINEdC?oc=5",
+    "category": "burger",
+    "published": "Fri, 04 Dec 2026 09:43:33 GMT",
+    "fetched_at": "2026-12-05T03:55:02.536332",
+    "menu_name": "おさるのジョージとマイメロディ＆クロミ",
+    "one_liner": "人気キャラのおもちゃが登場！"
+  },
+  {
+    "id": "41230dea16c75d671499d6cc04c27982",
+    "shop": "フレッシュネスバーガー",
+    "name": "年末年始のごほうびに！神戸牛１００％のぜいたくバーガーが期間限定で登場 - ｄメニューニュース",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPNEZjMEo4WExNU2p4OEFsSjFRNDNFdjJMM0hoem5Lc0hrNl9NOUdDSGlYcE",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNEZjMEo4WExNU2p4OEFsSjFRNDNFdjJMM0hoem5Lc0hrNl9NOUdDSGlYcExaV2NXNWNWUmVNTDlqOGY4eUpNVEw4TkFmaUtTMFVWMjVMbUVHdkVVcUdkdHRnc2VjdVZoWDJEdFdycjZoZ0NhWUVsVWliTzlZVkdkMmd30gGHAUFVX3lxTE51R2RyRjFYYU42TjB5bV9UaXRDQzhpaEkyVjIyZkthYTFPSGJhRHE5bDdaeldmRk53MnhEUDRtSEhJVzVNQW82S2VDUmVGdnNabEstUk9EVXdtV2Y1ZVpHSE96Nk8tbmZlc3RKSXZRXzN6Uml2azJfUTFHaFlkakFTR2R1MldSdw?oc=5",
+    "category": "burger",
+    "published": "Sun, 22 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-05T03:55:06.997065",
+    "menu_name": "神戸牛１００％のぜいたくバーガー",
+    "one_liner": "年末年始に味わう最高級神戸牛バーガー"
+  },
+  {
+    "id": "9d85671b4d757d2ac7ef4e01efce7a54",
+    "shop": "ゼッテリア",
+    "name": "ゼッテリアでミートパイ新発売、完熟トマトとひき肉をサクサク生地で包んだ冬メニュー - いこーよニュース",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE12cklRRDEwQ1ZPWWZqUjZsZ2hGWUxQdEZYWk81RnJTaUt6b2V0XzQ0aVl2NH",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12cklRRDEwQ1ZPWWZqUjZsZ2hGWUxQdEZYWk81RnJTaUt6b2V0XzQ0aVl2NHpSRFd0LWtoN2t0V2ZyZmlrdWxiQ0FDSG5PcmhQU0E?oc=5",
+    "category": "burger",
+    "published": "Thu, 03 Dec 2026 23:02:18 GMT",
+    "fetched_at": "2026-12-05T03:55:08.717444",
+    "menu_name": "ミートパイ",
+    "one_liner": "完熟トマトとひき肉のサクサクパイ"
+  },
+  {
+    "id": "e0b31ac57e1ccf2cd64eb24d4f3796f3",
+    "shop": "ケンタッキーフライドチキン",
+    "name": "“お箸で食べる”ケンタッキー「ケンタライスBOX」いよいよ発売！ 鶏だしで炊いたご飯にチキンをオン - グルメ Watch",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9telFPSW9oeERjVjJuQ1JlQ2lWWElCWkhTLWwyeTFWSkY1bmVCd2hSZW5CUz",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9telFPSW9oeERjVjJuQ1JlQ2lWWElCWkhTLWwyeTFWSkY1bmVCd2hSZW5CUzdUdm9kVGtPc3k3c3BsakZGM1Nrazd6a3Z5UkUtLU9qVzM5bzlzb2o4dU8tcTJHUUh6S1ZUSEE?oc=5",
+    "category": "burger",
+    "published": "Wed, 04 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-05T03:55:10.137621",
+    "menu_name": "ケンタライスBOX",
+    "one_liner": "鶏だしご飯とチキンの贅沢BOX"
+  },
+  {
+    "id": "7c3101e7a21814b9868284208f5f6ce1",
+    "shop": "かつや",
+    "name": "「かつやが趣向を変えてきた」ロースカツに目玉焼き＆ナポリタンのわんぱく盛り！ 長岡のソウルフードに着想を得た新作「あいがけ洋風カツライス」が新登場 - 朝日新聞",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE44eDk0Q3BWTDJTR3BVWHEwX2JoV0s3b285T050dV95TlNNSVVqMUVuU1lyLU",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44eDk0Q3BWTDJTR3BVWHEwX2JoV0s3b285T050dV95TlNNSVVqMUVuU1lyLU8zRkVCNXM5MDZWM1J3SHRUbU9YQkctUDNjSElUTUpDaHNKbw?oc=5",
+    "category": "don",
+    "published": "Thu, 05 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-05T03:55:24.935708",
+    "menu_name": "あいがけ洋風カツライス",
+    "one_liner": "ロースカツにナポリタンのわんぱく盛り"
+  },
+  {
+    "id": "32b10773d29d28cb5271d473d5aacc67",
+    "shop": "天丼てんや",
+    "name": "【本日発売】てんやの「たれづけ天丼」に冬の新作！ 海鮮4種で990円、うまそ！ - ASCII.jp",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlZHgxdnowQS1NR0UweUhHejE1NjRxUTdOckVfSGVUN2FOSi1zV3lwampMTU",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlZHgxdnowQS1NR0UweUhHejE1NjRxUTdOckVfSGVUN2FOSi1zV3lwampMTUFCa21jM0xLMXBiNmYzMURLaEpzdFVPMk8xaWNVXzRqdQ?oc=5",
+    "category": "don",
+    "published": "Thu, 12 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-05T03:55:27.100378",
+    "menu_name": "たれづけ天丼",
+    "one_liner": "海鮮4種が堪能できる冬の新作"
+  },
+  {
+    "id": "3c73b00313ef9170580d8e829cad0ee6",
+    "shop": "ガスト",
+    "name": "ガスト、34年前のメニューを復刻 創業当時に展開… 18日から限定で販売 - 山陽新聞",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVZFV21pb1BLbG1qNWRmeGVscWRlRmZyVDhQaEp4eEpXVzZHeTVCTkVHcG",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVZFV21pb1BLbG1qNWRmeGVscWRlRmZyVDhQaEp4eEpXVzZHeTVCTkVHcGxCdklWb01XbDdrU2hpX0RjdkpHVU9CS0w4WDFOWFVackRmZkY2NmRydHI5Y3JoZ2g2NXM2U2pXZVYwc0FCY2ZRT1V0SlUxYXd5UnFVZXpDQTQ?oc=5",
+    "category": "family",
+    "published": "Thu, 03 Dec 2026 22:55:38 GMT",
+    "fetched_at": "2026-12-05T03:55:28.083159",
+    "menu_name": "34年前のメニュー",
+    "one_liner": "創業当時の味が復活"
+  },
+  {
+    "id": "3214423a42988d692e7624c9470566af",
+    "shop": "デニーズ",
+    "name": "デニーズ、多くのお客様に愛され続ける冬の風物詩「牛フィレ肉とグラフォアのロッシーニ風」数量限定販売〜アメリカンビーフが当たるキャンペーンも同時開催〜 - 沖縄タイムス社",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RQVNqR2dnM2ZELTlWYXp6TGtoSVplbzc4eVB3enFrUXBCQ0VMRjFPWm04dE",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RQVNqR2dnM2ZELTlWYXp6TGtoSVplbzc4eVB3enFrUXBCQ0VMRjFPWm04dER5RzlaNjZ4WWtleHpUamRzcTl2c1BjSGpEdlM4WHpiZ1l2THJpaWR6Z0E?oc=5",
+    "category": "family",
+    "published": "Wed, 02 Dec 2026 01:52:02 GMT",
+    "fetched_at": "2026-12-05T03:55:29.055193",
+    "menu_name": "牛フィレ肉とグラフォアのロッシーニ風",
+    "one_liner": "贅沢食材が織りなす冬の絶品"
+  },
+  {
+    "id": "9bc2a315b64f1cedfbb61d99f46a1af3",
+    "shop": "ココス",
+    "name": "【ココス】ココスの「2026冬のランチメニュー」がスタート！柚子が爽やかに香るクリームパスタや1/2日分※1の野菜を使用したプレートが登場！ - とれまがニュース",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tUUlHZDFsSC0ta0FIUW9FcVVpbEt1TG82OUlmeURFeTdIX2JTeVU2aUZCVF",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tUUlHZDFsSC0ta0FIUW9FcVVpbEt1TG82OUlmeURFeTdIX2JTeVU2aUZCVF9WUE05MmlRWll0YU5neU9BQzRaT3YtN3lPLV9pVWFTMk9HVUtydVc0UkU4ZUxicHc2NXdO?oc=5",
+    "category": "family",
+    "published": "Fri, 04 Dec 2026 03:02:21 GMT",
+    "fetched_at": "2026-12-05T03:55:31.958600",
+    "menu_name": "2026冬のランチメニュー",
+    "one_liner": "柚子香るパスタと野菜たっぷりのプレート"
+  },
+  {
+    "id": "600768edc10b86e6c5ebc1deecba51ea",
+    "shop": "ジョナサン",
+    "name": "【半額クーポン祭り】ガスト、バーミヤン、ジョナサン、むさしの森珈琲、夢庵…すかいらーくグループ14ブランド（オトナンサー） - Yahoo!ニュース",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE01RkNiWEtMUWZFZk9TYkRILXUzX0hzeVl4amVJSWszSXdHUkhTdVN0MUZGZW",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01RkNiWEtMUWZFZk9TYkRILXUzX0hzeVl4amVJSWszSXdHUkhTdVN0MUZGZW03d3NzQVBiZ0VyUzh3VXZFSVNoZjdXTk5tMEUyRk1WbjFTNWt5VWV6QjBsSUo1ZzJLOVVHc1pKREhYcmFWc1doWjdla2d6cG0ycVE?oc=5",
+    "category": "family",
+    "published": "Thu, 03 Dec 2026 03:15:00 GMT",
+    "fetched_at": "2026-12-05T03:55:34.126202",
+    "menu_name": "半額クーポン祭り",
+    "one_liner": "人気ブランドのメニューが半額に"
   }
 ]
