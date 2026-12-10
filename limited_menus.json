@@ -1,17 +1,5 @@
 [
   {
-    "id": "b99a8ecb18af55be14682a4f56b33725",
-    "shop": "かっぱ寿司",
-    "name": "かっぱ寿司初の「福袋」が数量限定で登場！クーポンだけで元が取れる“オトク確定”の内容がすごい！ - ウレぴあ総研",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lTHRZQnd2VTY2YktYRVZmZ1VJelQxek1DNDJiT2JhVWRhTGc4Y1FvWldhV0",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lTHRZQnd2VTY2YktYRVZmZ1VJelQxek1DNDJiT2JhVWRhTGc4Y1FvWldhV05jREVoNDA5ei0tR014OFNLYjJBbi1ScFJCY2YyV2c?oc=5",
-    "category": "sushi",
-    "published": "Sun, 08 Nov 2026 12:45:00 GMT",
-    "fetched_at": "2026-11-09T02:07:46.503664",
-    "menu_name": "福袋",
-    "one_liner": "クーポンだけで元が取れるお得な福袋"
-  },
-  {
     "id": "8c133345688f6100df2fb138316ce7dc",
     "shop": "くら寿司",
     "name": "くら寿司「ぶりととろ」フェアで“寒ぶり”が一皿無料に！ 希少な「寒ぶりとろ」もひと足先に味わってみた（グルメ Watch） - Yahoo!ニュース",
@@ -48,18 +36,6 @@
     "one_liner": "お得に選べる寿司と丼のランチ"
   },
   {
-    "id": "c60b720ef12282599c259d2695c76d45",
-    "shop": "マクドナルド",
-    "name": "◆「Myマクドナルド リワード」に『原神』のオリジナルリワードが登場！ - マクドナルド",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE94ZTlhV0xIZk1MeHVLRVM1eWpDNlpQUTZpVkNUZUlIZTJLZWQtV2N6eFN2Z3",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94ZTlhV0xIZk1MeHVLRVM1eWpDNlpQUTZpVkNUZUlIZTJLZWQtV2N6eFN2Z3ZReXctS0VzOE5NV0NMcnZfTko1REp3TDV5b0dGNnY2bjRnWi1jbk1SRk1aMUpn?oc=5",
-    "category": "burger",
-    "published": "Sun, 08 Nov 2026 22:50:08 GMT",
-    "fetched_at": "2026-11-11T02:19:33.474408",
-    "menu_name": "『原神』のオリジナルリワード",
-    "one_liner": "マクドナルドと原神のコラボ特典"
-  },
-  {
     "id": "1c4010c6389b5ed220129fb0c1dfd68e",
     "shop": "マクドナルド",
     "name": "マクドナルド、ナゲット15ピース“期間限定”740円→490円 2種ソース新発売＆サンエックスパッケージで提供 - 山陰中央新報デジタル",
@@ -84,18 +60,6 @@
     "one_liner": "売れすぎて供給が追いつかないほど人気の商品"
   },
   {
-    "id": "b901028e7a6f644fd0c51c99d378d0e0",
-    "shop": "ケンタッキーフライドチキン",
-    "name": "【店舗限定】ケンタッキーが「ソフトクリーム」の販売開始！ ビスケットに挟む暴挙に出た / 余すところなく味わう方法を伝授 - ロケットニュース24",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zMnJocWpSM3hmUmVrS05zY2k5bjVzZTN6QnNjT1kzZEgwNnRFVURIbC01N0",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zMnJocWpSM3hmUmVrS05zY2k5bjVzZTN6QnNjT1kzZEgwNnRFVURIbC01N0xkdXlleVU1cDYtQXUtNFFNX0kxQ2h0R0gtaGhDZTY1UVp3WdIBXEFVX3lxTFBremRvZjQxb3FpUHAyMnVuOEJfT0J2NHMyZEUyUFlHS0R1SW9uNWtpdE9Ha1dMU0d6cTRpWFh1c2duYTdVdy14TXpvY2NQa2J5TS03NnpHY2FVbDUy?oc=5",
-    "category": "burger",
-    "published": "Mon, 09 Nov 2026 09:00:10 GMT",
-    "fetched_at": "2026-11-11T02:19:39.337101",
-    "menu_name": "ソフトクリーム",
-    "one_liner": "ビスケットに挟んで楽しむ絶品スイーツ"
-  },
-  {
     "id": "59f72f086c840ba3b82a513754514063",
     "shop": "スターバックス",
     "name": "スターバックス初のカプセルトイ『スターバックス ジョイフル カプセル』11月18日（水）全国発売人気ビバレッジやフードをモチーフにした“ぬいチャーム”全5種が登場 - スターバックス ストーリーズ",
@@ -106,18 +70,6 @@
     "fetched_at": "2026-11-11T02:19:41.388035",
     "menu_name": "スターバックス ジョイフル カプセル",
     "one_liner": "人気商品が可愛いぬいチャームに"
-  },
-  {
-    "id": "95f70e5ddc3892798426d5837479e493",
-    "shop": "吉野家",
-    "name": "「お得な祭りだぁ！」吉野家、2週間限定“本気”のお祭り開催「おぉぉぉ！これはありがたい！！」「ちょっと本気です」 - Infoseek",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GS3ZPSVg2UDNKZWlCZTBpU3dVdFFBNnMwb2x3cV84cU9wSmJJZzBJZUFhRE",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GS3ZPSVg2UDNKZWlCZTBpU3dVdFFBNnMwb2x3cV84cU9wSmJJZzBJZUFhREtGOG9nVDZVd0Q0c3czTGZreTNMX3MyUi1OWlItY2s3TUF5YmpBbkNYNlRvOS13?oc=5",
-    "category": "don",
-    "published": "Mon, 09 Nov 2026 09:15:00 GMT",
-    "fetched_at": "2026-11-11T02:19:49.785168",
-    "menu_name": "吉野家、2週間限定“本気”のお祭り",
-    "one_liner": "吉野家が贈る2週間限定の本気キャンペーン"
   },
   {
     "id": "02ca811880b4aa5497b4e252cafd4b1d",
@@ -190,18 +142,6 @@
     "fetched_at": "2026-11-11T02:20:15.277588",
     "menu_name": "蟹とビーフシチューの新作ピザ",
     "one_liner": "冬のパーティを彩る贅沢ピザ"
-  },
-  {
-    "id": "a793864e60aa3bdd30036c6ab8d5e772",
-    "shop": "ピザハット",
-    "name": "ピザハットでサーティワンのアイスが買える ポッピングシャワーなど3種が各370円、期間限定の表記なく「新定番」として全国で - https://mediadogs.jp/",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE83VWFxaDZNN1JNWFQ0NHU4RGhYSlgxZ0tYLWZicWZodXFJUExDUkRWa3ptNE",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83VWFxaDZNN1JNWFQ0NHU4RGhYSlgxZ0tYLWZicWZodXFJUExDUkRWa3ptNE9aenVESEMyVmZDMUFSYkNWYm05WVV5a2dwbEZkWlhvN2pkMlZVZm8wRGtMUWxnSnVlTElWdnRfUUdpT3I5em9DRWc?oc=5",
-    "category": "pizza",
-    "published": "Mon, 09 Nov 2026 02:39:04 GMT",
-    "fetched_at": "2026-11-11T02:20:15.278507",
-    "menu_name": "サーティワンのアイス",
-    "one_liner": "ピザハットで買える人気アイスの新定番"
   },
   {
     "id": "0cbad8b054e8da0cc028a414c2101150",
@@ -384,18 +324,6 @@
     "one_liner": "ごはんが見えないほど贅沢な具材"
   },
   {
-    "id": "3df975e2d47c17c8d69a072d81b33449",
-    "shop": "ガスト",
-    "name": "ガストの看板メニューを自宅で楽しめる！冷凍食品『10種チーズのチーズIN生ハンバーグ』新発売 - GourmetBiz",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE5DalNIM1VOMVl1MjFzMF91VTBIdHNleExMeFhpeDU3WXNSakpDS0FyRTl5SU",
-    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5DalNIM1VOMVl1MjFzMF91VTBIdHNleExMeFhpeDU3WXNSakpDS0FyRTl5SUVuQlF3Nk81emVtTUNCeldBbFJpRk5B?oc=5",
-    "category": "family",
-    "published": "Mon, 09 Nov 2026 07:25:31 GMT",
-    "fetched_at": "2026-11-12T03:27:51.097636",
-    "menu_name": "10種チーズのチーズIN生ハンバーグ",
-    "one_liner": "ガストの味を自宅で楽しむ冷凍ハンバーグ"
-  },
-  {
     "id": "af34c450af34a1d00497632d79cfc594",
     "shop": "幸楽苑",
     "name": "【幸楽苑】「大満足のボリューム」「ニンニク最高」期間限定で大人気ラーメンが復活中♡食べ応え抜群だよ！ - TRILL",
@@ -504,18 +432,6 @@
     "one_liner": "寒い日に最適で食べやすい限定品"
   },
   {
-    "id": "5d23a36a7a2b55452d1b6e34061101ac",
-    "shop": "スターバックス",
-    "name": "ふわふわ仕立て、冬の「ご自愛スープ」ほくほくポテトとミルクのやさしい味わいの『ポテト スープチーノ®』が登場 - スターバックス ストーリーズ",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zVE9CVURBcVVmYzBnTHd2VUJDOFNrQW4yVTBTRVNac3Vsc1NUbE9QTWtxV0",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zVE9CVURBcVVmYzBnTHd2VUJDOFNrQW4yVTBTRVNac3Vsc1NUbE9QTWtxV0ZZRDBHRFB6dTZrcVNnMkc2TTQxNi1PdXF6UFFiTmpDaXMxWTlzN2htd1VJQVFfRHV4amM?oc=5",
-    "category": "cafe",
-    "published": "Mon, 09 Nov 2026 01:30:00 GMT",
-    "fetched_at": "2026-11-13T02:59:11.100680",
-    "menu_name": "ポテト スープチーノ®",
-    "one_liner": "ポテトとミルクのやさしい味わい"
-  },
-  {
     "id": "dffd3938094f55bc4a883abc1aa320af",
     "shop": "タリーズコーヒー",
     "name": "期間限定フルーツティー タリーズコーヒージャパン | | 全国のニュース - 佐賀新聞",
@@ -538,18 +454,6 @@
     "fetched_at": "2026-11-13T02:59:13.802847",
     "menu_name": "サンマルクカフェ福袋2027",
     "one_liner": "大人かわいいグッズとチケット入り"
-  },
-  {
-    "id": "434f415ae4c11f61097ed64e03ec5227",
-    "shop": "スシロー",
-    "name": "スシロー 110円～「ジャンボとろサーモン」など登場、うに・ローストビーフや牡蠣フライなど冬メニュー - Yahoo!ニュース",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE0zdVkyV2FuZVVBakVQcW4xY0duSllZZmIzcHB3ZUl5TjRCeEZlOXhMbThIUn",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zdVkyV2FuZVVBakVQcW4xY0duSllZZmIzcHB3ZUl5TjRCeEZlOXhMbThIUnE0MVNmczdFcVhabDVUY0VuM01oVS10dy1yR3U4YnZBM05iSXRkZUhpRnBDNmJqUkI1aGljUzItLTI4ZmJNTDBtbkxmb2J0Vk9ZcWc?oc=5",
-    "category": "sushi",
-    "published": "Mon, 09 Nov 2026 08:02:04 GMT",
-    "fetched_at": "2026-11-14T02:45:25.752442",
-    "menu_name": "ジャンボとろサーモン、うに、ローストビーフ、牡蠣フライ",
-    "one_liner": "冬の味覚を堪能できる豪華フェア"
   },
   {
     "id": "826f83783bb15c02d5aeab7a2c7aa9d1",
