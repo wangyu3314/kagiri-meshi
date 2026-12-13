@@ -1,89 +1,5 @@
 [
   {
-    "id": "98c2920dabeb2fd4a595b0acd5099c0c",
-    "shop": "マクドナルド",
-    "name": "マクドナルド、11・18より『マックフルーリー ザクザク いちごのミルフィーユ味』期間限定発売 - 朝日新聞",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XelJKOTQxMWxfdkFHbzBSQjdFWVdITW9zdm5WRlNhaVRleXkzSC1ZV0lNY1",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XelJKOTQxMWxfdkFHbzBSQjdFWVdITW9zdm5WRlNhaVRleXkzSC1ZV0lNY1BlcGFkM2FFc2NIYUVCQ1B0c1VKalpLdVN3VXByVHNWR2NxWnRYX1JZ?oc=5",
-    "category": "burger",
-    "published": "Wed, 11 Nov 2026 19:00:00 GMT",
-    "fetched_at": "2026-11-12T03:27:31.072821",
-    "menu_name": "マックフルーリー ザクザク いちごのミルフィーユ味",
-    "one_liner": "ザクザク食感のいちごミルフィーユ"
-  },
-  {
-    "id": "1a662f02340e2e097adcce4c9eb01d9b",
-    "shop": "モスバーガー",
-    "name": "モスバーガー、大大大ヒット！！「世界中でいちばん美味しい」「期間限定なのがもったいない」初日から大反響！ - GourmetBiz",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE5SZi0yWllodnA2OGVNQXNYZUxKaVpoM3UyMVFjQXFXQWFFYzF1Vy00cl8zYj",
-    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5SZi0yWllodnA2OGVNQXNYZUxKaVpoM3UyMVFjQXFXQWFFYzF1Vy00cl8zYjRzaWtEdGQ1VzktaHJEVzNIT1lhUTJB?oc=5",
-    "category": "burger",
-    "published": "Thu, 12 Nov 2026 02:48:34 GMT",
-    "fetched_at": "2026-11-12T03:27:31.780387",
-    "menu_name": "モスバーガー",
-    "one_liner": "世界中で一番美味しいと評判の期間限定メニュー"
-  },
-  {
-    "id": "558c7b133c6fd682f17ad93ca0e6a523",
-    "shop": "ゼッテリア",
-    "name": "【ゼッテリア】「和バーガーフェア 第2弾」、まいたけ×竜田チキンのバーガー2商品を販売 - 食品産業新聞社ニュースWEB",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYQ1lFZW1mak9fMnlpM3lreW9vQ01DbG9ZUHNCX2V0cTRqamZyVEppWEVCWl",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYQ1lFZW1mak9fMnlpM3lreW9vQ01DbG9ZUHNCX2V0cTRqamZyVEppWEVCWlZQemZLNTh1WmtDZFBEUTdVc1o2TG12N0pkWVB3d3M4cg?oc=5",
-    "category": "burger",
-    "published": "Thu, 12 Nov 2026 01:44:04 GMT",
-    "fetched_at": "2026-11-12T03:27:35.079443",
-    "menu_name": "まいたけ×竜田チキンのバーガー",
-    "one_liner": "まいたけの旨味と竜田チキンの絶妙な調和"
-  },
-  {
-    "id": "660b0f88f72a8e0bec796b4279ae299b",
-    "shop": "ミスタードーナツ",
-    "name": "【福袋2027】ミスタードーナツ、“未年”を彩るフレンチウーラーのグッズが登場 ぬいぐるみやヘアバンドでキュートを届ける - Infoseek",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWZ1dObVk4LWtVa19HMVRUQ1JYcjZlUDRwT0RDZ21UUnVhMWliSnZsYm1zbk",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWZ1dObVk4LWtVa19HMVRUQ1JYcjZlUDRwT0RDZ21UUnVhMWliSnZsYm1zbkV5OTVrREd0cEZmNFB0QXZZMXRHY2xpMmsyNTRLWDVyeTl2clFpYlpxUTM5Sw?oc=5",
-    "category": "cafe",
-    "published": "Thu, 12 Nov 2026 01:17:08 GMT",
-    "fetched_at": "2026-11-12T03:27:41.891767",
-    "menu_name": "福袋2027",
-    "one_liner": "未年を彩るキュートな限定グッズ"
-  },
-  {
-    "id": "ff28dcff1ecbfbbdbdb82e0d9650c72b",
-    "shop": "吉野家",
-    "name": "吉野家が公式通販ショップで 2027年「福箱」を期間限定で販売開始 -先着5000個限定で干支「未」入り超小盛丼をプレゼント-（株式会社 吉野家） - Yahoo!ニュース",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZakZYSXJiZUJIMkxfb2lvb0J6MklMSEVZNldGenpGUVY2ZUVzS2tQTzFLN3",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZakZYSXJiZUJIMkxfb2lvb0J6MklMSEVZNldGenpGUVY2ZUVzS2tQTzFLN3Nhd2o5blZUQlRFVVFweFdPeC1kdFREUGMyNFVIQlNZV1hPTWFKOVU2bG1PckZwQm9JX0RaQ21TbTdPcjB5aHlVX3k5T0JLelpQTnc?oc=5",
-    "category": "don",
-    "published": "Thu, 12 Nov 2026 01:00:09 GMT",
-    "fetched_at": "2026-11-12T03:27:46.340962",
-    "menu_name": "2027年「福箱」",
-    "one_liner": "限定の干支丼付きでお得な福箱"
-  },
-  {
-    "id": "cab63e7b9cfbd8ef70e9f0476741eafa",
-    "shop": "なか卯",
-    "name": "【期間限定】「こ、こ、今年もきたー！」なか卯、“ごはんが見えないほど”の「天然丼」が登場「やばいやばい食べたい」 - TRILL",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lMHBmWExjWVhGV1JlYUVjeWpCbjNzUGE4eXlCZEF3VUM1cjN5OWZRcjNwU1",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lMHBmWExjWVhGV1JlYUVjeWpCbjNzUGE4eXlCZEF3VUM1cjN5OWZRcjNwU1VxRUNCU2NOaWhzR0xVTXpoQ2RocV9ucWVMVEk?oc=5",
-    "category": "don",
-    "published": "Thu, 12 Nov 2026 01:10:57 GMT",
-    "fetched_at": "2026-11-12T03:27:47.457445",
-    "menu_name": "天然丼",
-    "one_liner": "ごはんが見えないほど贅沢な具材"
-  },
-  {
-    "id": "072672b4bd97efc90ed68f5939f0aa24",
-    "shop": "かっぱ寿司",
-    "name": "モロゾフ、「アーモンドミルクプリン」をリニューアル！アーモンドのコクと風味を活かした期間限定プリン - GourmetBiz",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ITjJRanhOemp5cF83NllpZ3Z2dTZDYVhLVDh0NHU0UGRCNHZ3NFVUUEp3Ql",
-    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ITjJRanhOemp5cF83NllpZ3Z2dTZDYVhLVDh0NHU0UGRCNHZ3NFVUUEp3QlpwUXBTTW5MSm51SURjdmk2aTg3TWFB?oc=5",
-    "category": "sushi",
-    "published": "Thu, 12 Nov 2026 02:58:33 GMT",
-    "fetched_at": "2026-11-13T02:58:59.432378",
-    "menu_name": "アーモンドミルクプリン",
-    "one_liner": "アーモンドのコクと風味広がる限定プリン"
-  },
-  {
     "id": "07cdc112b00b3f0ad9e4c6395dce3085",
     "shop": "かっぱ寿司",
     "name": "かっぱ寿司で「焦がし栗のアイスカタラーナ」11月26日発売！世界大会金賞シェフ監修 - いこーよニュース",
@@ -94,78 +10,6 @@
     "fetched_at": "2026-11-13T02:59:00.588083",
     "menu_name": "焦がし栗のアイスカタラーナ",
     "one_liner": "金賞シェフ監修の濃厚な秋スイーツ"
-  },
-  {
-    "id": "29d0ac4177bab85033ba330e51f143db",
-    "shop": "魚べい",
-    "name": "発売直後から異例の争奪戦！！！「買える気がしない」「10軒以上回ったけど売ってない」「いったいどこに売ってるんですか！？」 - GourmetBiz",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTFBiMC1BSkJmVGEtZ0JOZEtUMFNqX0dzZ0thQ3JlOFZnakZFdzNqQzVQS0M3NE",
-    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBiMC1BSkJmVGEtZ0JOZEtUMFNqX0dzZ0thQ3JlOFZnakZFdzNqQzVQS0M3NEl0N2xDU0tEQWU3RVhOc0VBT0h5eUNR?oc=5",
-    "category": "sushi",
-    "published": "Wed, 11 Nov 2026 15:19:25 GMT",
-    "fetched_at": "2026-11-13T02:59:01.860917",
-    "menu_name": "発売直後から異例の争奪戦",
-    "one_liner": "入手困難な話題の注目メニュー"
-  },
-  {
-    "id": "86024e740b68b0128c4ab0571c554c86",
-    "shop": "マクドナルド",
-    "name": "期間限定【ハッピーセット】11/13発売の新作おもちゃを全部見せ「神クオリティ！」「絶対ほしい」 - Ameba News [アメーバニュース]",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTaHJUV2hYcm5JRnFnOEVmaTExWWo0VnVVM3g2RHU5RTdEQzFQYUE4UnlTY3",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTaHJUV2hYcm5JRnFnOEVmaTExWWo0VnVVM3g2RHU5RTdEQzFQYUE4UnlTY3JSYUNHUUVtUlUyZmFib3liaWtaUjRnRjhRVlNOVFMxOFV0dURfdw?oc=5",
-    "category": "burger",
-    "published": "Thu, 12 Nov 2026 06:47:45 GMT",
-    "fetched_at": "2026-11-13T02:59:02.463128",
-    "menu_name": "ハッピーセット",
-    "one_liner": "神クオリティの新作おもちゃ"
-  },
-  {
-    "id": "a70dd5f4d5052009a95b2587fd020aed",
-    "shop": "ケンタッキーフライドチキン",
-    "name": "ケンタッキー「欲望まみれの背徳バーガーズ」発売。チキンにマカロニチーズや厚切りベーコンを重ねる背徳感 - グルメ Watch",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE1Zei1FVzZReUpGb2JSZVphcWN4ejlrSk1uMTVaTy1RbjZDVkoydzl1YWR5MT",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Zei1FVzZReUpGb2JSZVphcWN4ejlrSk1uMTVaTy1RbjZDVkoydzl1YWR5MTBrNmxseDV4NkROMkFQd0JrMGtiXzdiTzJxa3pzMVZteVVmbXZEZ0hwNGJfcDBjXzJlbE1YdUE?oc=5",
-    "category": "burger",
-    "published": "Thu, 12 Nov 2026 03:01:15 GMT",
-    "fetched_at": "2026-11-13T02:59:09.223977",
-    "menu_name": "欲望まみれの背徳バーガーズ",
-    "one_liner": "チキンにチーズやベーコンの背徳感"
-  },
-  {
-    "id": "f292043d7c26d7d438b941ef28ba7e46",
-    "shop": "ケンタッキーフライドチキン",
-    "name": "ケンタッキー、初日から大反響！！！数量限定なので急げ「寒い日にぴったり」「食べやすい」「リピートしたくなる」 - GourmetBiz",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xYUVLYjlnRU01bVpVOTlkWU9vZ0NNRVBTYldiYU9aYkYzeTROTHk3c0tZZk",
-    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xYUVLYjlnRU01bVpVOTlkWU9vZ0NNRVBTYldiYU9aYkYzeTROTHk3c0tZZk5UYUd5OTJjNllvQUFuUHZxRzZfWEtR?oc=5",
-    "category": "burger",
-    "published": "Thu, 12 Nov 2026 07:40:40 GMT",
-    "fetched_at": "2026-11-13T02:59:09.226347",
-    "menu_name": "ケンタッキーの新メニュー",
-    "one_liner": "寒い日に最適で食べやすい限定品"
-  },
-  {
-    "id": "dffd3938094f55bc4a883abc1aa320af",
-    "shop": "タリーズコーヒー",
-    "name": "期間限定フルーツティー タリーズコーヒージャパン | | 全国のニュース - 佐賀新聞",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5INUNpcmROdXlSd1BoMXFPekJibmFfZXZ3OF9xSVo2VHBPdkdZcDVFQUhfaE",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5INUNpcmROdXlSd1BoMXFPekJibmFfZXZ3OF9xSVo2VHBPdkdZcDVFQUhfaEhocWNnTVAyOU9JSkdUajBMM1VfeW9fNHZqaDkwUGNyMTFn?oc=5",
-    "category": "cafe",
-    "published": "Thu, 12 Nov 2026 05:18:00 GMT",
-    "fetched_at": "2026-11-13T02:59:12.829373",
-    "menu_name": "期間限定フルーツティー",
-    "one_liner": "旬の果実を楽しめる爽やかな一杯"
-  },
-  {
-    "id": "8055581f77f4bfb9c25584acff7b2d16",
-    "shop": "サンマルクカフェ",
-    "name": "「サンマルクカフェ福袋2027」で“大人かわいい”グッズや500円チケット入った福袋などが12月26日より数量限定発売！冬初オンライン先行販売も開始 - めざましmedia",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KcmVZRVF5ODNUVXRBZTlxaTB3NWNYNGQ0QUhDdmFOS2puVFhYZGhxdWg0Z2",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KcmVZRVF5ODNUVXRBZTlxaTB3NWNYNGQ0QUhDdmFOS2puVFhYZGhxdWg0Z2lia1hmTHZUY3BidF9GNzdSaURWX25yd2ZCRnJudnhN?oc=5",
-    "category": "cafe",
-    "published": "Thu, 12 Nov 2026 03:33:00 GMT",
-    "fetched_at": "2026-11-13T02:59:13.802847",
-    "menu_name": "サンマルクカフェ福袋2027",
-    "one_liner": "大人かわいいグッズとチケット入り"
   },
   {
     "id": "826f83783bb15c02d5aeab7a2c7aa9d1",
@@ -226,18 +70,6 @@
     "fetched_at": "2026-11-15T02:12:47.272868",
     "menu_name": "寒ぶり、寒ぶりとろ、まぐろ中とろ",
     "one_liner": "旬の寒ぶりと極上中とろを堪能"
-  },
-  {
-    "id": "7779a89b3d7f45be55a67a2f4d31b668",
-    "shop": "松屋",
-    "name": "【松のや】ロースかつ定食、日本ハム「麦小町」【国産豚総選挙・期間限定メニュー】 - https://foodfighter.jp/",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE94Z0VycWtvWkhqVGotdVpUdERpZm9xWTBDNmJOSDZiT01EQ005TXQ0QWFPbX",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94Z0VycWtvWkhqVGotdVpUdERpZm9xWTBDNmJOSDZiT01EQ005TXQ0QWFPbXZQOUJmQWtkV3BmZnM1bXBWekpPeWhSQlh5a0M3Znc?oc=5",
-    "category": "don",
-    "published": "Thu, 12 Nov 2026 07:38:22 GMT",
-    "fetched_at": "2026-11-15T02:13:02.837682",
-    "menu_name": "ロースかつ定食（麦小町）",
-    "one_liner": "日本ハムのブランド豚を使用したジューシーな一品"
   },
   {
     "id": "b685eb41f3a54e1de77b81dde3ddd56d",
@@ -948,18 +780,6 @@
     "one_liner": "世界の珈琲と干支テディ入りの限定福袋"
   },
   {
-    "id": "93dd3d84f6cd03ebb1d52656ef90e05e",
-    "shop": "はなまるうどん",
-    "name": "深まる秋の食欲を満たす“旨み濃香”な鴨だしが楽しめるはなまるうどん全国初登場の「鴨ねぎうどん」「鴨せいろうどん」2種を10月22日（木）より期間限定販売 - 山陽新聞",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE00d1BKTV8zLVdBZjhzZG9FcVUtQlJ0bUxWM1J6Yjhra1hvV2trS0JMeGdQcG",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00d1BKTV8zLVdBZjhzZG9FcVUtQlJ0bUxWM1J6Yjhra1hvV2trS0JMeGdQcGZSTmhwOFdnNV9KWlNVNGZnWHg2SVczamNIdEs4ejNKTUU5emZWM2VjbUxuY05JQUN2S0dld0lfeFVQbw?oc=5",
-    "category": "men",
-    "published": "Thu, 12 Nov 2026 02:22:25 GMT",
-    "fetched_at": "2026-11-23T03:18:03.954247",
-    "menu_name": "鴨ねぎうどん、鴨せいろうどん",
-    "one_liner": "旨み濃香な鴨だしを堪能する一杯"
-  },
-  {
     "id": "0147f5af90a25b628365db5e8d6c95bf",
     "shop": "一風堂",
     "name": "10月16日(金)より「一風堂」41周年創業祭がスタート｜記念ラーメン第一弾「巡る鶏白湯」を世界各地のIPPUDOで同時発売 - ウォーカープラス",
@@ -1080,18 +900,6 @@
     "one_liner": "期間限定でプレゼントがもらえる"
   },
   {
-    "id": "5d5d110c97789a40b446f9d4db54490d",
-    "shop": "ゼッテリア",
-    "name": "【ゼッテリア】香ばしさとほろ苦さを堪能できる“濃ほうじ茶”スウィーツ ゼッテリア「濃ほうじ茶スウィーツフェア」初開催 - CLASSY.[クラッシィ]",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE12c0NCYWRPU0M5M0wtbXVfVWY3MGhjS3FqX0R1d1VxVWJPbG84Y0w3R3A1N0",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12c0NCYWRPU0M5M0wtbXVfVWY3MGhjS3FqX0R1d1VxVWJPbG84Y0w3R3A1N0R0UWF5TGRSWFlwYVV5MTJ0eDd2UmRRaHg2LW90VXlZNnRaZDk?oc=5",
-    "category": "burger",
-    "published": "Wed, 11 Nov 2026 14:59:53 GMT",
-    "fetched_at": "2026-11-25T05:05:56.373265",
-    "menu_name": "濃ほうじ茶スウィーツ",
-    "one_liner": "香ばしさとほろ苦さを堪能できる"
-  },
-  {
     "id": "40a580a99f5bf9d0bf8b0141335fc4fd",
     "shop": "ケンタッキーフライドチキン",
     "name": "「待っていたよ」ケンタッキー、人気商品の数量限定販売予告に「もうそんな季節か」「美味しそ〜」の声！ - ｄメニューニュース",
@@ -1138,18 +946,6 @@
     "fetched_at": "2026-11-25T05:06:09.889087",
     "menu_name": "旨辛新作鍋",
     "one_liner": "汗が止まらない旨辛な冬の新作鍋"
-  },
-  {
-    "id": "f13675b96a4f773fdff7f42a99a5516a",
-    "shop": "ガスト",
-    "name": "【11月12日開始】ガスト×Mrs. GREEN APPLE第2弾！限定お皿・青りんごムース登場｜宮崎 - ほんみや宮崎",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQR2tQbFdOXzJJczMxTUZuS1RSTzBkVUFoX1J4bWNoMU4wV2lYSVJtUVJlWk",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR2tQbFdOXzJJczMxTUZuS1RSTzBkVUFoX1J4bWNoMU4wV2lYSVJtUVJlWklkNTkwS01oWk9sdjIzdTR5VEtYeDQtY0VKNU9hVm5CamZhLURBWEtUSEJhRGdHUlJHVmxrSHlSVmZ5TjlOa1Q4SDN6cW0zMjlydExLSE9PSG81elowSEw5b19XQW9ha3RUcGc?oc=5",
-    "category": "family",
-    "published": "Thu, 12 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-11-25T05:06:17.463751",
-    "menu_name": "限定お皿・青りんごムース",
-    "one_liner": "Mrs. GREEN APPLEとの限定コラボメニュー"
   },
   {
     "id": "e844429abc6ed0faacdb07f578f9e408",
@@ -1462,18 +1258,6 @@
     "fetched_at": "2026-11-27T04:37:15.807082",
     "menu_name": "生姜焼き",
     "one_liner": "甘辛タレと生姜が香る絶品定食"
-  },
-  {
-    "id": "43fa58548d14861a1ab68bc003c8b34d",
-    "shop": "ロイヤルホスト",
-    "name": "“ロイヤルホスト史上最高”と自負する待望のフェア復活！「Good JAPAN 夏のカレーフェア」を開催 - ウォーカープラス",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPVTEzb0Q4dUxqeVVoLTNveGJybzdVTGtBcXRaejhRd2thbjJmMXV3NlRZTV",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPVTEzb0Q4dUxqeVVoLTNveGJybzdVTGtBcXRaejhRd2thbjJmMXV3NlRZTVBDMWxWRUpXQy0yS3JlQjJ3UU95RE5iRjVmT1k3UDlqRm5n0gFbQVVfeXFMTTZPNXFKYm5URHFxRkFnd2xHbnBRS1A3UlNnUnp1UDlTWURYUWM0WFJlaG5rZnUwRUlvMzFudFM2azR6QzJRVXhGTWRLTGZLWDFyZUFRWW9PUGFFRQ?oc=5",
-    "category": "family",
-    "published": "Thu, 12 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-11-27T04:37:17.737016",
-    "menu_name": "Good JAPAN 夏のカレーフェア",
-    "one_liner": "ロイヤルホスト史上最高のカレー"
   },
   {
     "id": "ccf0fad05c0a59d8f699817a6c315fb1",
@@ -2604,18 +2388,6 @@
     "one_liner": "完熟トマトとひき肉のサクサクパイ"
   },
   {
-    "id": "32b10773d29d28cb5271d473d5aacc67",
-    "shop": "天丼てんや",
-    "name": "【本日発売】てんやの「たれづけ天丼」に冬の新作！ 海鮮4種で990円、うまそ！ - ASCII.jp",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlZHgxdnowQS1NR0UweUhHejE1NjRxUTdOckVfSGVUN2FOSi1zV3lwampMTU",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlZHgxdnowQS1NR0UweUhHejE1NjRxUTdOckVfSGVUN2FOSi1zV3lwampMTUFCa21jM0xLMXBiNmYzMURLaEpzdFVPMk8xaWNVXzRqdQ?oc=5",
-    "category": "don",
-    "published": "Thu, 12 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-12-05T03:55:27.100378",
-    "menu_name": "たれづけ天丼",
-    "one_liner": "海鮮4種が堪能できる冬の新作"
-  },
-  {
     "id": "3c73b00313ef9170580d8e829cad0ee6",
     "shop": "ガスト",
     "name": "ガスト、34年前のメニューを復刻 創業当時に展開… 18日から限定で販売 - 山陽新聞",
@@ -2902,18 +2674,6 @@
     "fetched_at": "2026-12-08T07:56:04.493216",
     "menu_name": "究極のチョコクロ",
     "one_liner": "バター10倍、チョコ2倍の濃厚な味わい"
-  },
-  {
-    "id": "5314ffd53dc8f1fa40987625acce0b24",
-    "shop": "コメダ珈琲店",
-    "name": "コメダの「ムッシュコメダ」が待望の発売！チーズがなだれるボリュームたっぷりな一品をレポ（あかし） - エキスパート - Yahoo!ニュース",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUEZWVlZrc0liX3RBQ0t1NFN5QzgxTWdpakZRNGxaaXhTb0ZpbXNYY0M5SE",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUEZWVlZrc0liX3RBQ0t1NFN5QzgxTWdpakZRNGxaaXhTb0ZpbXNYY0M5SEpzekQybEphdHBIeUtPUXgzVWh0XzNrbEloNzh5dnBVTC0zWU9fN2ttRHVzS3AtRHBfLXg3QkdCNFN1ZXRKLWRmOWYtNElfTzI5NW15RFpCZW4wc1d1?oc=5",
-    "category": "cafe",
-    "published": "Thu, 12 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-12-08T07:56:08.001088",
-    "menu_name": "ムッシュコメダ",
-    "one_liner": "チーズがなだれるボリュームの一品"
   },
   {
     "id": "42ce3ae837df50cca310b11546990898",
@@ -3418,5 +3178,125 @@
     "fetched_at": "2026-12-12T12:01:21.669090",
     "menu_name": "ピザ味",
     "one_liner": "ドミノ・ピザとの本格コラボ商品"
+  },
+  {
+    "id": "4ab3dae54a2ac2cdc5bf4562271fb029",
+    "shop": "くら寿司",
+    "name": "くら寿司「まぐろ勉強会」で“漁場”と“熟成”のこだわりを聞いた！ 新商品「極上めばちまぐろ」もひと足先に味わってみた - グルメ Watch",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBaSDFxa0tBbDdvbGFiM2Vlc01qQW5NX09xdl9JdVBweFRNUEVaQVdXYTVKQn",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaSDFxa0tBbDdvbGFiM2Vlc01qQW5NX09xdl9JdVBweFRNUEVaQVdXYTVKQnZaVGhTU2NmV29aMHlTbUM2RUtVblNaTndSdk5YdVdNanB5Sk9zS2pBU25ZcElEWU8xTzk5Snc?oc=5",
+    "category": "sushi",
+    "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-13T09:49:38.290103",
+    "menu_name": "極上めばちまぐろ",
+    "one_liner": "漁場と熟成にこだわった極上の味"
+  },
+  {
+    "id": "28676920fddad43d6b1b054cfb0b65f6",
+    "shop": "マクドナルド",
+    "name": "期間限定【ハッピーセット】12/11発売の新作おもちゃを全部見せ！「絶対買う♡」「楽しみすぎ！」 - Ameba News [アメーバニュース]",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QUHhzMWRTbXBRdThyTFg4SjVaTG80ZEpNaTRPMWUyakQtRGt1cnFWVmdHX2",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QUHhzMWRTbXBRdThyTFg4SjVaTG80ZEpNaTRPMWUyakQtRGt1cnFWVmdHX2ZwU0tEOW9RRTJWXzB0UFNUOWw0NFZtSWl5OERRSHI1clZtUldUblQ3VEE?oc=5",
+    "category": "burger",
+    "published": "Wed, 09 Dec 2026 09:00:00 GMT",
+    "fetched_at": "2026-12-13T09:49:41.897268",
+    "menu_name": "ハッピーセット",
+    "one_liner": "新作おもちゃ付きの限定セット"
+  },
+  {
+    "id": "f6d01dd9a02091097116718edb4668bf",
+    "shop": "ゼッテリア",
+    "name": "ゼッテリア『夏バーガーフェア』開催へ「あなたはどちらの夏気分？」【期間限定で4種発売】 - 山陽新聞",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNW9XbWxpSlJscTYtN3pqTDZlakZfS1MxZnNnTzNrNWk0LUJHcXcwZkVVWm",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNW9XbWxpSlJscTYtN3pqTDZlakZfS1MxZnNnTzNrNWk0LUJHcXcwZkVVWm9rVm5yZnpjVDhQMEZuUFRyU1d1bUFyMFkwVUc5Y1FWOVp1MmFJQ2dqeEdWMGljRjFsX1pvRlRaNzU2TUo1LTlGZFZtUkpiQkkyTHdFY1RvVnlWa2lNRURnQ0MxbEdVMElEaFY2WVVvTzlIZW00ZFZsTHU0a09kU09VLTNLZXVrUVREbWpvVF9pd1ExOFJGZ2NaaFpDSm5LRVpLS3lGTHFXU3l4cTZqbldURFhVUDlGUTI?oc=5",
+    "category": "burger",
+    "published": "Wed, 09 Dec 2026 22:09:58 GMT",
+    "fetched_at": "2026-12-13T09:49:47.052025",
+    "menu_name": "夏バーガーフェア",
+    "one_liner": "夏気分を楽しむ期間限定バーガー"
+  },
+  {
+    "id": "90f7fd976ff0b6b4c5961a65fab252b7",
+    "shop": "ケンタッキーフライドチキン",
+    "name": "KFC『欲望まみれの背徳バーガーズ』発売 厚切りベーコン×ガーリックマヨ、初登場マッケンチーズの2種 - 食品産業新聞社ニュースWEB",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE84b3BDM2d3RzBuMGhlNlhfaGN0Q09XMGk1dUI3OXRsdEFBTTBiblBBeW96Mn",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84b3BDM2d3RzBuMGhlNlhfaGN0Q09XMGk1dUI3OXRsdEFBTTBiblBBeW96MnloZ09wZHlEeGhVLU5FS2REeFlXbDBkV1hSb3o0NGt1UA?oc=5",
+    "category": "burger",
+    "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-13T09:49:48.612833",
+    "menu_name": "欲望まみれの背徳バーガーズ",
+    "one_liner": "背徳感あふれる濃厚な新作バーガー"
+  },
+  {
+    "id": "4b14dc0c7db4c53b87d47fc9c569ec9f",
+    "shop": "スターバックス",
+    "name": "【きょうから】「とってもかわいい」京都のスタバ4店舗だけ！2027年の干支アイテム“ひつじ”が登場（Lmaga.jp） - Yahoo!ニュース",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9JcmVXVTBpME01cFNNRHZ5QVpoclJlVXRNYTB6Y1dmN1kxblIyNHFEbUJ2bl",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JcmVXVTBpME01cFNNRHZ5QVpoclJlVXRNYTB6Y1dmN1kxblIyNHFEbUJ2blY2MTNwV0ROcmdacTVrZkVheUNCLTRfcUloUjQ0TFppUWl1djF4d1FaTTBmT3YzZWItMnlSSF83TkpCZk5GSUFjSW9qYmpGSE9Kdk0?oc=5",
+    "category": "cafe",
+    "published": "Sat, 12 Dec 2026 22:00:00 GMT",
+    "fetched_at": "2026-12-13T09:49:49.525722",
+    "menu_name": "2027年の干支アイテム“ひつじ”",
+    "one_liner": "京都4店舗限定の可愛いひつじグッズ"
+  },
+  {
+    "id": "2673a5b6e1f0d2e404a05a55719725fd",
+    "shop": "サンマルクカフェ",
+    "name": "【福袋2027】「サンマルクカフェの福袋」店舗&オンラインで発売！“チョコクロBOX福袋”などタイプ別の全4種 - ウレぴあ総研",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6S2dmY0FpZ3F3SFVVcFI5VjJ0TXpPZTZNTGNHMmRJMnFKbk1SR1JqenUzZz",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6S2dmY0FpZ3F3SFVVcFI5VjJ0TXpPZTZNTGNHMmRJMnFKbk1SR1JqenUzZzlsQzdKTmtpejZyWWhOcmw3QzVOTF96ZXNuUEVHZ2c?oc=5",
+    "category": "cafe",
+    "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-13T09:49:54.042049",
+    "menu_name": "サンマルクカフェの福袋",
+    "one_liner": "チョコクロなど4種の選べる福袋"
+  },
+  {
+    "id": "847856bf8a86ab4803f2f33b5b80016a",
+    "shop": "松屋",
+    "name": "「お得すぎて心配」【松屋】3日間限定！“最大290円引き”が見逃せない！→さらに、今だけの“肉てんこ盛り定食”も登場 - TRILL",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jalVaNXM4WVFZY0l2OXpIRW9ld0tzcDlfUVdvVG1mTTVOWTRHVTlEblQ0VH",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jalVaNXM4WVFZY0l2OXpIRW9ld0tzcDlfUVdvVG1mTTVOWTRHVTlEblQ0VHhIb3RwZWdBcl9Qd3pDanRjTFJESml4bGdjR2s?oc=5",
+    "category": "don",
+    "published": "Fri, 27 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-13T09:49:58.482881",
+    "menu_name": "肉てんこ盛り定食",
+    "one_liner": "最大290円引きのお得な限定定食"
+  },
+  {
+    "id": "43fa58548d14861a1ab68bc003c8b34d",
+    "shop": "ロイヤルホスト",
+    "name": "“ロイヤルホスト史上最高”と自負する待望のフェア復活！「Good JAPAN 夏のカレーフェア」を開催 - ウォーカープラス",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPVTEzb0Q4dUxqeVVoLTNveGJybzdVTGtBcXRaejhRd2thbjJmMXV3NlRZTV",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPVTEzb0Q4dUxqeVVoLTNveGJybzdVTGtBcXRaejhRd2thbjJmMXV3NlRZTVBDMWxWRUpXQy0yS3JlQjJ3UU95RE5iRjVmT1k3UDlqRm5n0gFbQVVfeXFMTTZPNXFKYm5URHFxRkFnd2xHbnBRS1A3UlNnUnp1UDlTWURYUWM0WFJlaG5rZnUwRUlvMzFudFM2azR6QzJRVXhGTWRLTGZLWDFyZUFRWW9PUGFFRQ?oc=5",
+    "category": "family",
+    "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-13T09:50:07.147820",
+    "menu_name": "Good JAPAN 夏のカレーフェア",
+    "one_liner": "ロイヤルホスト史上最高のカレー"
+  },
+  {
+    "id": "0e8fe1d0849ef17340aa78fef6585520",
+    "shop": "ジョナサン",
+    "name": "ジョナサンが冬フェアと新カテゴリーを開始へ - Dellows News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0N1NpbnpiYUM2UGNvdjhobGZXMVZtb1RUcjk5STlrc0RtS25vTUlubjNwel",
+    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0N1NpbnpiYUM2UGNvdjhobGZXMVZtb1RUcjk5STlrc0RtS25vTUlubjNwelpkRDhUWkdHb2dRZFZhYnBZZVln?oc=5",
+    "category": "family",
+    "published": "Thu, 10 Dec 2026 19:30:07 GMT",
+    "fetched_at": "2026-12-13T09:50:11.239389",
+    "menu_name": "冬フェアと新カテゴリー",
+    "one_liner": "旬の食材と新たな食体験を堪能"
+  },
+  {
+    "id": "a908a2095003a1ebc5e3ef4e6c577c2c",
+    "shop": "富士そば",
+    "name": "富士そばの旨辛メニュー「赤富士」シリーズが12月に期間限定で登場 - South65",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAJBVV95cUxPVWx5aEhuVGxoWmg4X1ZRUkVEeFJzSXpWSV95WFNnemV1UlJvc2x3NmdBY1",
+    "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPVWx5aEhuVGxoWmg4X1ZRUkVEeFJzSXpWSV95WFNnemV1UlJvc2x3NmdBY19zQ0x6RDVXLXVqdmtPLWp0OWFmN01TY3lQMlpLVUxhbUY0ZU0xMWRYWHB1QmNRcVJKUFV3dy1zYlhjemIxZ2QyNU1iM0Y0cEVVMWNQV3lXUFVRLUFtUTlRNEd5TTd0X0daM1dmUGhlYjhsQ001RDNYY21icGtZc0tCOUJlejZWWEIzRXhFbWQxeWUtZGFOdy03RGxpZ3RPb0djOU1BVERnOVZ4WUI5RmxXLVc5OWR1dGVFcHkyVTdCX2hxYnlaS01Kam5UNDV4WjhJVl9lMjlSRHcwelBPaEo0VVMxQ0QwRjdkdHBrdHYtTF8talE3YUNzbmI1Z0t6NFhsY2E1VENtX0N0RWHSAb4CQVVfeXFMT2VnbzQ5WlIzSzhnUVFOaWtfbFpQZU1Pbk5VY1ZjZUo2d0xEeml5cS1La0xkN2xLVXNCeGJDNWNlekl6LV9ROGZ5b25TVlVEVE15VGtpTXhrQ25IcnNncTRHb2ktNzNreUMteGxvM0VUMGViWXBacXFkcTUtRkR2bXlzOEdOeERPSmZyUTBWVUFjODhoQW13Ymt0WEh5d0FNX21uTWFDSFpoQmExQnhWTjhEcVh2RW1zVjl4N1hZa3laR21GcFdFdlJEbkZWZTBPcG9USmxLanlzRmpyd0lpZ1gtOUFWOXcxSjFEbHVlSXNEc3Q0UkgyX0FtV0hnNVJfNWFjejdDaGR6TWNvZXpxaUtickwtaW4yaG1SVnNqVThFY0ZIZlJ6VUZFUGktVFJEcWwzMWVPVXJFNENTMENB?oc=5",
+    "category": "men",
+    "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-13T09:50:16.997315",
+    "menu_name": "赤富士",
+    "one_liner": "旨辛さがクセになる期間限定メニュー"
   }
 ]
