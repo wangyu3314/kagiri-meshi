@@ -1,29 +1,5 @@
 [
   {
-    "id": "06803e3325d65b0636fd56bd18c10b89",
-    "shop": "くら寿司",
-    "name": "【くら寿司】寒ぶり、寒ぶりとろ、まぐろ中とろ「ぶりととろ」フェア - オトナンサー",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE5JLWpobF9vLUEyYTdoTVJnYUlUNm5iVnNYaTUxemduTllERFllMXRjS2ROX2",
-    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5JLWpobF9vLUEyYTdoTVJnYUlUNm5iVnNYaTUxemduTllERFllMXRjS2ROX2FNSGp6M01PYXhWYXdyT21NY2dEel9R?oc=5",
-    "category": "sushi",
-    "published": "Sun, 15 Nov 2026 02:03:39 GMT",
-    "fetched_at": "2026-11-15T02:12:47.272868",
-    "menu_name": "寒ぶり、寒ぶりとろ、まぐろ中とろ",
-    "one_liner": "旬の寒ぶりと極上中とろを堪能"
-  },
-  {
-    "id": "a14d6bc391434a7c8661885a214e70de",
-    "shop": "丸亀製麵",
-    "name": "讃岐うどんの名店が丸亀製麺に期間限定で集結！『讃岐うどん職人祭2026』開催決定！2026年5月25日（月）～27日（水）丸亀製麺 神田小川町店に6つの名店が登場 - 山陽新聞",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBN180ajVPUG1OVnN6bUlkVU5yUm01NG1TZmlWc3htUzRrT2ljOXQ1NHI4M0",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBN180ajVPUG1OVnN6bUlkVU5yUm01NG1TZmlWc3htUzRrT2ljOXQ1NHI4M0JIRW00TDFOdUlUTWw0YmdfRVRiZXRMY2M5ZkhRZ0E?oc=5",
-    "category": "men",
-    "published": "Sun, 15 Nov 2026 08:04:51 GMT",
-    "fetched_at": "2026-11-16T02:26:36.894696",
-    "menu_name": "讃岐うどん職人祭2026",
-    "one_liner": "讃岐の名店が丸亀製麺に集結"
-  },
-  {
     "id": "9b43a1b0623ef1e4ee35010c9fd0eb2b",
     "shop": "はま寿司",
     "name": "すき家、「Sukiシェイク 塩バターキャラメル」発売！秋冬にぴったりな濃厚でコクのある味わい - GourmetBiz",
@@ -190,18 +166,6 @@
     "fetched_at": "2026-11-18T03:55:49.487209",
     "menu_name": "食べラー白髪ねぎ牛丼",
     "one_liner": "ラー油とねぎが絡む旨辛牛丼"
-  },
-  {
-    "id": "8e24ce9d0ceaa639c3cabc433fa50642",
-    "shop": "松屋",
-    "name": "「最近、松屋から新商品が出ないなぁ…」SNSで遭遇した“見逃せない情報”に「歴代最高レベル」「うますぎる…」 - TRILL",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xNXhSV0wwSVlFNjBpUUt5U2hSTkZqTWxrQXZkLWdwc2Q1RlFWSnp0eXUxTX",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xNXhSV0wwSVlFNjBpUUt5U2hSTkZqTWxrQXZkLWdwc2Q1RlFWSnp0eXUxTXBNdTQzYlFCU3lSYjhPeHJYNWxITUpWVmxXVVU?oc=5",
-    "category": "don",
-    "published": "Sun, 15 Nov 2026 09:05:00 GMT",
-    "fetched_at": "2026-11-18T03:55:50.772175",
-    "menu_name": "最近、松屋から新商品が出ないなぁ…",
-    "one_liner": "歴代最高レベルのうますぎる新メニュー"
   },
   {
     "id": "bb66b15ae70cec2c2570b5449e310730",
@@ -574,18 +538,6 @@
     "fetched_at": "2026-11-22T02:42:45.467749",
     "menu_name": "ベーコンエッグ定食",
     "one_liner": "429円からの充実した朝食"
-  },
-  {
-    "id": "11504a7ecaa3af3f01e4a38b8c303550",
-    "shop": "デニーズ",
-    "name": "上品な甘味と芳醇な香りを堪能。デニーズでみずみずしいマスクメロンを使った贅沢デザートが6品登場 - ウォーカープラス",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE81UzNoSzZfcEhFMUlGRzVqRW96WVhiVm9Pc1RIcmVKU2FLYVhEWGFTY2twUk",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81UzNoSzZfcEhFMUlGRzVqRW96WVhiVm9Pc1RIcmVKU2FLYVhEWGFTY2twUkFpSVhKaDJHSnFSSVd2WVZwRnU0Y1dUUnpYQnRJd25HSGdR0gFbQVVfeXFMTnVOVWE3NGk3V19WcHJQd3NHMWlJMGhkOF9EcnZsVDN2cVNndTktTTQ2WUl0aUMzZWNqUlVDYUVXbVE1dmZIYmhldlk5c0MxOHhVRTVGbk1ieU9ucw?oc=5",
-    "category": "family",
-    "published": "Sun, 15 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-11-22T02:42:48.189089",
-    "menu_name": "みずみずしいマスクメロンを使った贅沢デザート",
-    "one_liner": "上品な甘味と芳醇な香りを堪能"
   },
   {
     "id": "7750df92e37dff3a82c377c6f9ce0400",
@@ -3336,18 +3288,6 @@
     "one_liner": "貝の旨みが凝縮した贅沢な一杯"
   },
   {
-    "id": "d365991fa60774838a3990caf63a714c",
-    "shop": "スシロー",
-    "name": "【スシロー新作】苦味＆渋みがいい！「香り豊かな紅茶とミルクのパフェ」登場。税込360円から - Yahoo!ニュース",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdGpwNDVUbkEzS2FGSllYSTlEUjRWX1JZeEkzbUIwTTJzZnRtazFJZWxHYV",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdGpwNDVUbkEzS2FGSllYSTlEUjRWX1JZeEkzbUIwTTJzZnRtazFJZWxHYVVMeklULWNhSzlUUVNZUHoxVm5GVGJOOEdkOC1WY2JlYklrcDk0Um5lRDdjVzQ3RmRuYlVhOUt2V2VuM0lQM1lqZUFRcmRiOGtyMHZRRDhkWUlfSFRL?oc=5",
-    "category": "sushi",
-    "published": "Sun, 15 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-12-15T16:17:08.986023",
-    "menu_name": "香り豊かな紅茶とミルクのパフェ",
-    "one_liner": "紅茶の苦味と渋みが楽しめるパフェ"
-  },
-  {
     "id": "bc22d9e9764061ac044c6ac85fb7b820",
     "shop": "マクドナルド",
     "name": "これは羨ましい...「日本でも売ってほしい！」マクドナルドに映画『ホーム・アローン』限定メニュー登場！ 温かいチョコ×オレオのフルーリーや全4種の靴下セット【英】（ウィメンズヘルス） - Yahoo!ニュース",
@@ -3394,18 +3334,6 @@
     "fetched_at": "2026-12-15T16:17:19.619489",
     "menu_name": "ハイキュー!!コラボ福袋",
     "one_liner": "豪華グッズと食事券が入った数量限定福袋"
-  },
-  {
-    "id": "79fd0a5b7c1a32cee6bb030c443cd79d",
-    "shop": "モスバーガー",
-    "name": "モスバーガー、大大大ヒット！！「世界中でいちばん美味しい」「期間限定なのがもったいない」ファン熱狂の新作3選 - 千葉テレビ放送株式会社",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE03blJxcXVsZVdFZUtlM0xJQVVwVnlUaV9UUGE2UzlBQm10emtmX2ZaOXVlTW",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03blJxcXVsZVdFZUtlM0xJQVVwVnlUaV9UUGE2UzlBQm10emtmX2ZaOXVlTWY5eUo4OFoxTGJibGVmQmNHYktERzMxVVpfOS1WUURaMXhKanVmMXZYSXo0?oc=5",
-    "category": "burger",
-    "published": "Sun, 15 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-12-15T16:17:19.620735",
-    "menu_name": "モスバーガーの新作",
-    "one_liner": "ファン熱狂の絶品期間限定メニュー"
   },
   {
     "id": "74b7eefb3355d920483590099895ecdf",
@@ -3514,5 +3442,113 @@
     "fetched_at": "2026-12-15T16:18:14.654023",
     "menu_name": "濃厚ラザニア風ピザ",
     "one_liner": "ワンコインで楽しめる濃厚な味わい"
+  },
+  {
+    "id": "818501c60d4c568cf4d95511a306c63a",
+    "shop": "スシロー",
+    "name": "スシロー、300円台クリスマスケーキ今日発売。過去には「安いのにレベル高い」「びっくり」の声も（ハフポスト日本版） - Yahoo!ニュース",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE55V0ZoU3U2ejJjLTBfbGxuRVkyUHRjRjJERmQ3QklKcWt6ZTFhRUVfaWRGYT",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55V0ZoU3U2ejJjLTBfbGxuRVkyUHRjRjJERmQ3QklKcWt6ZTFhRUVfaWRGYTVmNENoc0hkUkludjYxYk9fNm1ZT2Vweko3eGVnSTItRGV5WU0zT0FkeVF3OFVhYWlNTVIydEZIVVBhaDBrVTBsSFZUTW5mTkJtTTA?oc=5",
+    "category": "sushi",
+    "published": "Tue, 15 Dec 2026 03:30:00 GMT",
+    "fetched_at": "2026-12-16T09:59:03.425367",
+    "menu_name": "クリスマスケーキ",
+    "one_liner": "300円台で楽しめる高コスパケーキ"
+  },
+  {
+    "id": "e5afb9b1469e4cfa8c6f130433436a1f",
+    "shop": "スシロー",
+    "name": "本日発売！ スシローの『ゴディバ監修スイーツ』全4品が390円〜登場。濃厚パフェや初フラッペなど - 朝日新聞",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aR2xVZ2I4eUlaTTVsb1N6LUJUdEt6X0tnZ0FvbFZjWnIzRkQ4UEZZMmVwRk",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aR2xVZ2I4eUlaTTVsb1N6LUJUdEt6X0tnZ0FvbFZjWnIzRkQ4UEZZMmVwRkEzQkx4M096NW9DODY2dHZndlhXX05rOUV6YWJBUkYwaW9LSQ?oc=5",
+    "category": "sushi",
+    "published": "Tue, 15 Dec 2026 04:30:00 GMT",
+    "fetched_at": "2026-12-16T09:59:03.812989",
+    "menu_name": "ゴディバ監修スイーツ",
+    "one_liner": "濃厚パフェやフラッペなど贅沢スイーツ"
+  },
+  {
+    "id": "d75c1dcfe347fa9e1edbb59cd3283387",
+    "shop": "モスバーガー",
+    "name": "「これが寒い日には良いんですよね」モスバーガー、冬の“期間限定メニュー”を告知！「まじで美味しい」「冬が来た」 - au Webポータル",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5FcGRaN1JxYkZoRFFMc0tTY0U2eXpBVV84b19NZVliZWhBVk9rR0IxZTlNRn",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FcGRaN1JxYkZoRFFMc0tTY0U2eXpBVV84b19NZVliZWhBVk9rR0IxZTlNRnF6TGQ3WFlrS20yVklsZmhSY29CUDBEcmFBQ3g0dlVIUTRmMHFzTS13WktNTFpmZURRYmVaYXRBcG1n?oc=5",
+    "category": "burger",
+    "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-16T09:59:11.454747",
+    "menu_name": "冬の“期間限定メニュー”",
+    "one_liner": "寒い日にぴったりの絶品メニュー"
+  },
+  {
+    "id": "bbc02eb99cd4ea5e3b0e00e7d078a4ad",
+    "shop": "モスバーガー",
+    "name": "【2026年12月】モスバーガーの一番くじ最新一覧｜発売予定とコンビニ取扱店舗 - キャラグー",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE1MdWRBNG1wUHdkQjRmWGQxNWpwNkhfRE9sNGNVdU5MLUJWU3lvVExScnJvd0",
+    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1MdWRBNG1wUHdkQjRmWGQxNWpwNkhfRE9sNGNVdU5MLUJWU3lvVExScnJvd0xLVTMtSGRzZGdpN0R5MFFDcEFV?oc=5",
+    "category": "burger",
+    "published": "Sat, 12 Dec 2026 14:10:59 GMT",
+    "fetched_at": "2026-12-16T09:59:12.314275",
+    "menu_name": "モスバーガーの一番くじ",
+    "one_liner": "モスバーガーのグッズが当たる一番くじ"
+  },
+  {
+    "id": "6d39fbfe9032fb4c5ce494688be14753",
+    "shop": "スターバックス",
+    "name": "【伊丹市】発売延期を経てついに登場！スタバのカプセルトイを求めてイオンモール伊丹に大行列！ - 地域ニュースサイト号外NET",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE4taVJjem81R0hUbjIxOWcyUHlCUTd5LWxSRVB2V296dThvZWw5TFFVYkI5Zl",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4taVJjem81R0hUbjIxOWcyUHlCUTd5LWxSRVB2V296dThvZWw5TFFVYkI5Zldxc3JnOXdZREJDWXpBMVE5ZTVtNkl0MGRWSXdSN0xwLVFoWWh0ajk0ZjJn?oc=5",
+    "category": "cafe",
+    "published": "Thu, 19 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-16T09:59:19.026949",
+    "menu_name": "スタバのカプセルトイ",
+    "one_liner": "発売延期を経てついに登場！"
+  },
+  {
+    "id": "16c10f6352fc6da3d70d1a0d76eee5d6",
+    "shop": "タリーズコーヒー",
+    "name": "タリーズの「福袋」にオンライン限定3種登場！ 2Wayトートや干支ミニテディのセット - クランクイン！",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJd2ZheGxXa1laVXhxYUFYU0xQUTZTb2Uta1cxWU40V1ZhT3NQc2dPMld5an",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJd2ZheGxXa1laVXhxYUFYU0xQUTZTb2Uta1cxWU40V1ZhT3NQc2dPMld5anRYVXJPb2xYR1IxV1pDZUhVS2xXdnFxSmhOTWsydnRLWA?oc=5",
+    "category": "cafe",
+    "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-16T09:59:21.517647",
+    "menu_name": "タリーズの「福袋」",
+    "one_liner": "限定トートや干支テディ付きの豪華福袋"
+  },
+  {
+    "id": "62d6deeaa71e659a89f64efe15282c71",
+    "shop": "ガスト",
+    "name": "【ガスト】お食事クーポン付き「HAPPY BAG」が12月22日登場！ひつじ変身ネコロボトート＆優待券2000円分など4点セット - LASISA",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiREFVX3lxTE1TalE1aGRjd3VlLUlORzNUU3hKemx2dHJTUXJEWUFGY0lQSGNEVF9KYmRHQ3",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1TalE1aGRjd3VlLUlORzNUU3hKemx2dHJTUXJEWUFGY0lQSGNEVF9KYmRHQ3RJX1dEYWc1ek5vRXdPWE1n?oc=5",
+    "category": "family",
+    "published": "Wed, 16 Dec 2026 02:01:58 GMT",
+    "fetched_at": "2026-12-16T09:59:34.834581",
+    "menu_name": "HAPPY BAG",
+    "one_liner": "優待券と可愛いトートの福袋"
+  },
+  {
+    "id": "11504a7ecaa3af3f01e4a38b8c303550",
+    "shop": "デニーズ",
+    "name": "上品な甘味と芳醇な香りを堪能。デニーズでみずみずしいマスクメロンを使った贅沢デザートが6品登場 - ウォーカープラス",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE81UzNoSzZfcEhFMUlGRzVqRW96WVhiVm9Pc1RIcmVKU2FLYVhEWGFTY2twUk",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81UzNoSzZfcEhFMUlGRzVqRW96WVhiVm9Pc1RIcmVKU2FLYVhEWGFTY2twUkFpSVhKaDJHSnFSSVd2WVZwRnU0Y1dUUnpYQnRJd25HSGdR0gFbQVVfeXFMTnVOVWE3NGk3V19WcHJQd3NHMWlJMGhkOF9EcnZsVDN2cVNndTktTTQ2WUl0aUMzZWNqUlVDYUVXbVE1dmZIYmhldlk5c0MxOHhVRTVGbk1ieU9ucw?oc=5",
+    "category": "family",
+    "published": "Fri, 11 Dec 2026 11:21:13 GMT",
+    "fetched_at": "2026-12-16T09:59:35.342231",
+    "menu_name": "みずみずしいマスクメロンを使った贅沢デザート",
+    "one_liner": "上品な甘味と芳醇な香りを楽しむ贅沢なメロンデザート"
+  },
+  {
+    "id": "4dd45aa78ed127553928d27da72b036d",
+    "shop": "バーミヤン",
+    "name": "「なにがない？」バーミヤン、“なにかがない”鍋の登場予告に「汁！！」「もち！？」「肉無し」予想合戦 - ｄメニューニュース",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFQtRXlkX2JReXNZaG9wanlzWkdwOFB2cUpfREkxcUVYRXpmMGxQNG44Q0",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFQtRXlkX2JReXNZaG9wanlzWkdwOFB2cUpfREkxcUVYRXpmMGxQNG44Q0ZtODcyZXhqZDdlR3NnMmVsWFlpUkJ5NG9KbnFYejZWcFIxaFNwZVI1c2RLb0JoWHhTbUpCa3RnOUxrYzJpbllMTUxTamtrdEZWdmdpUERqUGvSAYoBQVVfeXFMTkxPZVZiekIyUlFGbXVKZGdZeW9lUzFrdHN2M21WdTVVQzMxZUZJN0hpRm1lYTdzcGxsSGJURzEyMGlFRl9oeUtma09SVVdldDAtamhuNHVzTE5kZFZjaG9FWlVKV3BqUHBiNEtlOUhpRnJ4WW5oXzAtZlNGbjN3RHRZUjUwam9YSXF3?oc=5",
+    "category": "family",
+    "published": "Tue, 15 Dec 2026 06:05:00 GMT",
+    "fetched_at": "2026-12-16T09:59:42.464156",
+    "menu_name": "なにかがない鍋",
+    "one_liner": "何かが欠けた驚きの新作鍋"
   }
 ]
