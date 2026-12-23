@@ -1,53 +1,5 @@
 [
   {
-    "id": "0b984c0677eb311ac5bfdf4eaa7a2d14",
-    "shop": "かつや",
-    "name": "429円から！かつやの朝食がリニューアルしたよ。新登場のベーコンエッグ定食は要チェック！販売店舗も紹介するよ。 - Infoseek",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBDb2RnZ3hEV2RBaVp0ZXlYaE1JdGFQSy1qMnBIS3N3N0l4YnV5ZXdsSGJadE",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDb2RnZ3hEV2RBaVp0ZXlYaE1JdGFQSy1qMnBIS3N3N0l4YnV5ZXdsSGJadEdqRFpjZE4xalkyWEZ1ZjJlWnFmb0xrTm9fX1liUC1FU1B3WExMZzVTV0NzaERPY25feU15UVNsNTY2M0o?oc=5",
-    "category": "don",
-    "published": "Sat, 21 Nov 2026 22:06:00 GMT",
-    "fetched_at": "2026-11-22T02:42:45.467749",
-    "menu_name": "ベーコンエッグ定食",
-    "one_liner": "429円からの充実した朝食"
-  },
-  {
-    "id": "b4624715bdc87314a41ba591c0ed43c2",
-    "shop": "マクドナルド",
-    "name": "史上過去イチかもしれん…反則級の美味しさ確定！破壊力エグい！人気爆発の予感！【マクドナルド】11/25日～期間限定販売！ - │BABYDOT（ベイビードット）",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5QnhtUnlBdnh1UURuQjItZnU5eFZDMVlDbHBEX0czQ1NUc1g4RU93M1BMRD",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5QnhtUnlBdnh1UURuQjItZnU5eFZDMVlDbHBEX0czQ1NUc1g4RU93M1BMRDkyMUp1c1NoNVhGY3NzVVBnZ1JwdDAteVRuUVBEUHNMeHFJRWpzb29NTlNyVU1yYk5CclA2?oc=5",
-    "category": "burger",
-    "published": "Sat, 21 Nov 2026 09:30:13 GMT",
-    "fetched_at": "2026-11-23T03:17:36.947796",
-    "menu_name": "マクドナルドの期間限定メニュー",
-    "one_liner": "史上過去イチの反則級の美味しさ"
-  },
-  {
-    "id": "2611cbf244492aa532cde1a3f364bbf9",
-    "shop": "マクドナルド",
-    "name": "マクドナルドが「ホーム・アローン」とコラボ、限定ソックス付きセットや新作ポテトが登場 - DAILYSUN NEW YORK",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwZ2ZYTVFhbWVZa2lRVkJTNGtwVW9HTmtzMzdTempIcFdqMEZRUnhGQW9rNm",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwZ2ZYTVFhbWVZa2lRVkJTNGtwVW9HTmtzMzdTempIcFdqMEZRUnhGQW9rNm1PQVpyeXUwMktYRFpiYWRDYUNYS3lYcTR5NVNxVFVKLTc1RW82c200YUt0Sg?oc=5",
-    "category": "burger",
-    "published": "Sun, 22 Nov 2026 01:00:00 GMT",
-    "fetched_at": "2026-11-23T03:17:37.862667",
-    "menu_name": "限定ソックス付きセットや新作ポテト",
-    "one_liner": "ホーム・アローンとコラボした限定メニュー"
-  },
-  {
-    "id": "44b9c4280b1f02101c51181d5b421838",
-    "shop": "タリーズコーヒー",
-    "name": "【福袋2027】世界のコーヒーや干支をモチーフにしたテディが入ったタリーズの福袋 「2027 HAPPY BAG」登場 - ぴあエンタメ情報",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5CbGJ6SXpKMDhmZGNZTzBhQXJuM2pUemVHaWU1ZC1yVHU3cC1TMlE0cUJNLX",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CbGJ6SXpKMDhmZGNZTzBhQXJuM2pUemVHaWU1ZC1yVHU3cC1TMlE0cUJNLXlUR2U3NDNfZFM5cTRaQ29QeE1ZUEVRZ0U5aVozeDlnUmpsVllmeXZiVjJ4QVFBa2gzcjNkeGlVMTFuQQ?oc=5",
-    "category": "cafe",
-    "published": "Sat, 21 Nov 2026 11:00:00 GMT",
-    "fetched_at": "2026-11-23T03:17:46.343243",
-    "menu_name": "タリーズの福袋 「2027 HAPPY BAG」",
-    "one_liner": "世界の珈琲と干支テディ入りの限定福袋"
-  },
-  {
     "id": "d323f3fcff4b348a0a1ee584ae059a63",
     "shop": "バーガーキング",
     "name": "骨付きチキン24ピース バーガーキングの冬限定パック、11月27日発売 - にいがた経済新聞",
@@ -1260,18 +1212,6 @@
     "one_liner": "モスとコラボした限定スナック"
   },
   {
-    "id": "5ed0df673a26b0d054635b3200360d3b",
-    "shop": "スターバックス",
-    "name": "【新商品】スターバックス® DELIGHT ME® メリーベリーチョコレートラテが期間限定で登場♪ - 千葉テレビ放送",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDdU8tV05qdTh4VWhQNjRaRUdUVDFhWHBZR3g4czRVeUNXVE43WE4zYjlSTT",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDdU8tV05qdTh4VWhQNjRaRUdUVDFhWHBZR3g4czRVeUNXVE43WE4zYjlSTTRVdnRQZXdGN0Y5OW9uWlhfVTNicGdQLU5MTm9PSzhxOTAtX3hOWHl0M3hZ?oc=5",
-    "category": "cafe",
-    "published": "Sat, 21 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-12-04T11:20:04.301546",
-    "menu_name": "スターバックス® DELIGHT ME® メリーベリーチョコレートラテ",
-    "one_liner": "ホリデー気分高まる限定チョコレートラテ"
-  },
-  {
     "id": "d8f1edf7c7bfd40251a28f5a0f94b6f7",
     "shop": "スターバックス",
     "name": "【本日発売】スタバの真っ赤な新作フラペ！ いちご果肉＆マカロン入り - ASCII.jp",
@@ -1882,18 +1822,6 @@
     "fetched_at": "2026-12-11T11:50:22.782530",
     "menu_name": "クランキーコラボ菓子パン＆焼き菓子",
     "one_liner": "クランキーの食感を楽しめる新スイーツ"
-  },
-  {
-    "id": "5dea8f29f62ea2dcb299f82a7d00909a",
-    "shop": "ココス",
-    "name": "ココスが10月1日より季節のグルメ～きのこ～を開催へ 新メニューを発売 - Dellows News",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE1tREFKUWtrWXhPYnZZenZKZTJySFhETEp2OTdjQ0JNU21oZjltUWJNUlBwVX",
-    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1tREFKUWtrWXhPYnZZenZKZTJySFhETEp2OTdjQ0JNU21oZjltUWJNUlBwVXZHSEhTMk5YNDFZanpiSWpGT2c?oc=5",
-    "category": "family",
-    "published": "Sat, 21 Nov 2026 12:01:35 GMT",
-    "fetched_at": "2026-12-11T11:50:28.109464",
-    "menu_name": "季節のグルメ～きのこ～",
-    "one_liner": "秋の味覚、きのこを贅沢に使用した新メニュー"
   },
   {
     "id": "36873ed4156816e845d506214a3b9fc3",
@@ -2940,18 +2868,6 @@
     "one_liner": "牛肉100%の贅沢ハンバーグ"
   },
   {
-    "id": "a2952dc6b22692f78710dcd4294823df",
-    "shop": "松屋",
-    "name": "松屋、『牛カットステーキ丼』ダブル・トリプルの新登場をアプリ通知で告知 - ギュメシー",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFBKemFGWEpVWnYtSE45OThtbFR1RlB1ZHR5bDBKQzVKTV83ajNKV21hOFgtVT",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBKemFGWEpVWnYtSE45OThtbFR1RlB1ZHR5bDBKQzVKTV83ajNKV21hOFgtVTgtZFUwY0Y1b3I3T1hZdFBuWE96eFUtZDE?oc=5",
-    "category": "don",
-    "published": "Sat, 21 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-12-19T01:45:48.070412",
-    "menu_name": "牛カットステーキ丼",
-    "one_liner": "選べる肉の量で満足感抜群の丼"
-  },
-  {
     "id": "86993eb7dbd610fb922eea978c20d0fb",
     "shop": "松屋",
     "name": "【松のや】南九州の豊かな自然が育んだ伝統の味「\"国産 黒豚\"ロースかつ定食」発売 - 松屋",
@@ -3360,18 +3276,6 @@
     "one_liner": "冬のカフェタイムを彩る甘い贅沢"
   },
   {
-    "id": "740c6ac172b89c609f2ccdd32a3ba7ba",
-    "shop": "スターバックス",
-    "name": "「スターバックス初のカプセルトイ」発売中！ 手のひらサイズの可愛いぬいチャーム全5種登場 - ぴあエンタメ情報",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VQzF5XzRpRVdhWlN6UzM1VGNGaVJiTnAtaWtoVV8zUzktTDljbjNsejA0SD",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VQzF5XzRpRVdhWlN6UzM1VGNGaVJiTnAtaWtoVV8zUzktTDljbjNsejA0SDJEdzZna3RPQlloUmY0aFhKTXZZdmRVd196NDkzRFhSd2I5WDdBcFF2dnZz?oc=5",
-    "category": "cafe",
-    "published": "Sat, 21 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-12-22T03:36:00.963858",
-    "menu_name": "スターバックス初のカプセルトイ（手のひらサイズの可愛いぬいチャーム）",
-    "one_liner": "スタバ初の可愛いぬいチャーム"
-  },
-  {
     "id": "43583392fd68f1fe692484496659dae1",
     "shop": "タリーズコーヒー",
     "name": "期間限定フルーツティー タリーズコーヒージャパン - 山陽新聞",
@@ -3502,5 +3406,185 @@
     "fetched_at": "2026-12-22T03:36:45.385542",
     "menu_name": "500円からの新商品",
     "one_liner": "手軽に楽しめる500円ピザ"
+  },
+  {
+    "id": "5221e74a3280c46067404ea80a206d78",
+    "shop": "はま寿司",
+    "name": "今こそ行くべき回転寿司4大チェーン》目玉「フェア」「ランチ」で120％の満足を！（女性セブンプラス - Yahoo!ニュース",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9qeGxHdkV0ajJPU1dNbkpITXdCdXhPOC1ZdkE0UDRRbnRuT0pFcjhseVFxQz",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qeGxHdkV0ajJPU1dNbkpITXdCdXhPOC1ZdkE0UDRRbnRuT0pFcjhseVFxQzFnZS1sZ05NOEo2cDdpQTRJRWltZDRtVzd5ME0xeUZJeUV4MEdrV1psdG5mdnBDOXZSZWtCRUI2cmhfOVh0Y1BoOXpmbF95Sm1KNFU?oc=5",
+    "category": "sushi",
+    "published": "Fri, 18 Dec 2026 08:30:00 GMT",
+    "fetched_at": "2026-12-23T02:58:38.464738",
+    "menu_name": "今こそ行くべき回転寿司4大チェーン",
+    "one_liner": "お得なフェアとランチで大満足"
+  },
+  {
+    "id": "54e972a96ff84958ca2c28826f788f71",
+    "shop": "かっぱ寿司",
+    "name": "かっぱ寿司、平日ランチの「日替わりランチセット」に“サーモン小丼”が登場！ 寿司2貫と味噌汁付きで869円から（グルメ Watch） - Yahoo!ニュース",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1TVXdKRi1aZnNoZ3lfaXZCQUtraTZDZFY5QTJ0QlNrcFdOUmZCdXFvSzVVbE",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TVXdKRi1aZnNoZ3lfaXZCQUtraTZDZFY5QTJ0QlNrcFdOUmZCdXFvSzVVbEdubXhrWmwyeUNQbmVwcnpXaUhkRUVodDFqT3h0WXJaaS0wOENES0hjMElPbGt2NnVNMkVlRTBDNUtvYm9OLUxOZEx0Q05iLXZzdTA?oc=5",
+    "category": "sushi",
+    "published": "Wed, 16 Dec 2026 06:31:00 GMT",
+    "fetched_at": "2026-12-23T02:58:41.651390",
+    "menu_name": "日替わりランチセット（サーモン小丼）",
+    "one_liner": "寿司と味噌汁が付いたお得なランチセット"
+  },
+  {
+    "id": "1180a5cde550985aecd25f9a9ae384ea",
+    "shop": "マクドナルド",
+    "name": "■「Myマクドナルド リワード」にナゲットモチーフの限定グッズが登場！ - マクドナルド",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE56dmUwMjhVdjVZaGhzTmgwVHhVaVJ5Q1FYSmFqMnJCRG5KZUxTSksxVmwzUD",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56dmUwMjhVdjVZaGhzTmgwVHhVaVJ5Q1FYSmFqMnJCRG5KZUxTSksxVmwzUDFjWTdaSGE2a00tbzI0a280bmdHVHY5cUJfUVVsd0oyT2xXZjVRdnYtVWprZENR?oc=5",
+    "category": "burger",
+    "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-23T02:58:45.081714",
+    "menu_name": "ナゲットモチーフの限定グッズ",
+    "one_liner": "ナゲットが限定グッズになって登場"
+  },
+  {
+    "id": "19e7f2fcae15a37d8a0506096f6b0a95",
+    "shop": "マクドナルド",
+    "name": "マクドナルドの「ホーム・アローン」コラボがついに発売、限定ソックスに映画を再現した新作ポテトも - DAILYSUN NEW YORK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nNXdTZnpydWs5dzFUdnJwY24xb1JTb1VQaUh3c2M5ZU1UVWowUU9YUzdvdD",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nNXdTZnpydWs5dzFUdnJwY24xb1JTb1VQaUh3c2M5ZU1UVWowUU9YUzdvdDZMRkFSdl9rQ08yYkYwNjFYSHVKajd6clBIT1BvcE5YbUFqdklOZU5DYXFZLQ?oc=5",
+    "category": "burger",
+    "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-23T02:58:45.648498",
+    "menu_name": "限定ソックスに映画を再現した新作ポテト",
+    "one_liner": "映画を再現したポテトと限定ソックス"
+  },
+  {
+    "id": "5e78029730ca98bc2b4a411cd17a9bff",
+    "shop": "モスバーガー",
+    "name": "モスバーガー、熱々のホワイトソースとミートソースがたっぷり！「ボックスポテト ～ホワイト＆ミートソース～」を発売 - グルメ Watch",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9lcFJNdXJzRTVOUnc3NUpPcUQ5WENHWTZ2RzI3ZTFtdlEzRmlQbktjMG8xUH",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lcFJNdXJzRTVOUnc3NUpPcUQ5WENHWTZ2RzI3ZTFtdlEzRmlQbktjMG8xUHdUblV5ejJ6TTlvMFRFTU9qNG9YOWs2WE5FWmNEV3ZYN0twWHBMMkdhQXVuQTVKS2U4RTJnWWc?oc=5",
+    "category": "burger",
+    "published": "Tue, 22 Dec 2026 02:28:29 GMT",
+    "fetched_at": "2026-12-23T02:58:46.842407",
+    "menu_name": "ボックスポテト ～ホワイト＆ミートソース～",
+    "one_liner": "熱々ソースが絡む絶品ポテト"
+  },
+  {
+    "id": "ba0cb2f39c8667b752941385dd5b016a",
+    "shop": "フレッシュネスバーガー",
+    "name": "ハマったら最後！でも、ハマっちゃう！パクチー5倍もOK！フレッシュネスバーガーから爆香パクチー炸裂の「パクチーチキンバーガー」登場 - ウォーカープラス",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qSjVSOEJ0b3lHXzc0QU1MVEZOaHBKc1ZBa1VkbThBZzhiU3VZY3czcDZQV2",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qSjVSOEJ0b3lHXzc0QU1MVEZOaHBKc1ZBa1VkbThBZzhiU3VZY3czcDZQV2JDNlJDMENWdF9oTk1pbXV2OWNnNzlNVHlvVng2TUZpYnd30gFbQVVfeXFMTUk1TzBOQnhPTXp6STIweTZUUndSb19xODhKVXc0LVI2eUVMUTBXcXR4VHcxV2YyaEVxSzZucWFZWm9Yc3ZlXzJiOWxONzBrbk9taGlLdGVhcXd4RQ?oc=5",
+    "category": "burger",
+    "published": "Mon, 21 Dec 2026 22:28:13 GMT",
+    "fetched_at": "2026-12-23T02:58:50.004003",
+    "menu_name": "パクチーチキンバーガー",
+    "one_liner": "パクチー5倍も可能な爆香バーガー"
+  },
+  {
+    "id": "2964fe366036b9600494eeda9d45325d",
+    "shop": "スターバックス",
+    "name": "【スタバ 新作フードメニュー】「白桃ほうじ茶タルト」や和風スコーンサンドが登場！ オススメスイーツ4選＜12月26日発売＞ - MEN'S NON-NO WEB",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE02RGVjY3NJaEVSUzRqbUgtQkdGck8zV3dDSWpuQmJkaGpYVzVNdXFaVExtMj",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE02RGVjY3NJaEVSUzRqbUgtQkdGck8zV3dDSWpuQmJkaGpYVzVNdXFaVExtMjVSZ3FGdkhrQi1lMTJPS2lLOXNJUXoteVMzZV9LT3Jqemotbk9MQnlYeVJkd0dmcw?oc=5",
+    "category": "cafe",
+    "published": "Tue, 22 Dec 2026 14:01:39 GMT",
+    "fetched_at": "2026-12-23T02:58:54.466912",
+    "menu_name": "白桃ほうじ茶タルト、和風スコーンサンド",
+    "one_liner": "冬に楽しむ絶品和風スイーツ"
+  },
+  {
+    "id": "9937cf81dc3bc8ba3c7b858cbc4aef99",
+    "shop": "スターバックス",
+    "name": "焙煎にこだわり、引き出した香ばしさと奥深いコクのほうじ茶を楽しむ『深煎り焙煎 ほうじ茶 フラペチーノ®』『深煎り焙煎 ほうじ茶 ラテ』12月26日（土）発売 - スターバックス ストーリーズ",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwWXhVcno5eHEwZm5heDVHX2Z5U2NXMUM5czVtcEdHQmt3ZTRfRDN6S0dTMV",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwWXhVcno5eHEwZm5heDVHX2Z5U2NXMUM5czVtcEdHQmt3ZTRfRDN6S0dTMVNPdDMyckVzdzVCRVlEM0pya0RSU2V1VmtaNTdoTUFBVmNjNnAwV21fVnRNVFVwLW1tQzA?oc=5",
+    "category": "cafe",
+    "published": "Fri, 18 Dec 2026 01:30:00 GMT",
+    "fetched_at": "2026-12-23T02:58:54.467211",
+    "menu_name": "深煎り焙煎 ほうじ茶 フラペチーノ®、深煎り焙煎 ほうじ茶 ラテ",
+    "one_liner": "香ばしさと奥深いコクのほうじ茶"
+  },
+  {
+    "id": "8732395ed0962b0f52d42cb507c491b3",
+    "shop": "タリーズコーヒー",
+    "name": "タリーズ「熟成抹茶 くちどけ和三盆の宇治抹茶ラテ」など2品を12月26日発売 「茶人の正月」に着想、約2週間限定 - Yahoo!ニュース",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFB4aHBFUU1DcEZVZXpxYklWS3hUUFdpYzVJLUtzYU9JT0NfeUdVRGY0WEdBdT",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4aHBFUU1DcEZVZXpxYklWS3hUUFdpYzVJLUtzYU9JT0NfeUdVRGY0WEdBdTZqT2d4RnhQaHU0S1ljbEtjbk1SRWlSb0Q5Yk5JT0xwSHVldUlYN1d3NUhTRTZ2V1I1SEFoZW5wMnF2eXFVcHJTcHc5RVZMRmhubTA?oc=5",
+    "category": "cafe",
+    "published": "Tue, 22 Dec 2026 10:11:51 GMT",
+    "fetched_at": "2026-12-23T02:58:56.854425",
+    "menu_name": "熟成抹茶 くちどけ和三盆の宇治抹茶ラテ",
+    "one_liner": "茶人の正月を表現した濃厚な抹茶ラテ"
+  },
+  {
+    "id": "74c3b31e42abdcd719e76e41ab7909c4",
+    "shop": "タリーズコーヒー",
+    "name": "タリーズ、熟成抹茶ラテや信州りんごのフルーツティーを発売 - Dellows News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTFBwS0o0TWN0MFppbjBjbkJXSGZVcXFxcGpfb3hpbzFCNUdjZ2V2NVE2U0NyQ2",
+    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBwS0o0TWN0MFppbjBjbkJXSGZVcXFxcGpfb3hpbzFCNUdjZ2V2NVE2U0NyQ21NcFo0dmJhSkt6Z0ZINmZNRzR3?oc=5",
+    "category": "cafe",
+    "published": "Tue, 22 Dec 2026 05:00:01 GMT",
+    "fetched_at": "2026-12-23T02:58:56.856537",
+    "menu_name": "熟成抹茶ラテや信州りんごのフルーツティー",
+    "one_liner": "秋の味覚を楽しめる贅沢な限定ドリンク"
+  },
+  {
+    "id": "52e4ab45c4460dbefd1b410d064d23b9",
+    "shop": "サンマルクカフェ",
+    "name": "サンマルクの肉系ランチがうまそ！甘辛プルコギのホットサンド新登場 - ASCII.jp",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIWlZvaEZSTlVIcVZmRldxdXF4V05CdGxWMkhFMUxYY0wxUXR3VXVabFNmNF",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIWlZvaEZSTlVIcVZmRldxdXF4V05CdGxWMkhFMUxYY0wxUXR3VXVabFNmNFVQaFlCWWxXeHBtRVBDVGgwZ0JWVTVFX2FwZHFNbW5LZQ?oc=5",
+    "category": "cafe",
+    "published": "Sat, 28 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-23T02:58:59.075155",
+    "menu_name": "甘辛プルコギのホットサンド",
+    "one_liner": "甘辛い肉の旨味が詰まった絶品ホットサンド"
+  },
+  {
+    "id": "0228dd1505a82a6f3e183aaf99a9c820",
+    "shop": "松屋",
+    "name": "松屋『牛カットステーキ丼』、発売から28日で販売終了 - ギュメシー",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE4zdFZJTTd2ZFVoZ3kwZUZrZU12S2F2ek9LTU5aNjFRQWJaRWlsQVN5RHlHZF",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4zdFZJTTd2ZFVoZ3kwZUZrZU12S2F2ek9LTU5aNjFRQWJaRWlsQVN5RHlHZFl1VVR5SWQ4bkhreDdwbDdBLUI0eWhIYXI?oc=5",
+    "category": "don",
+    "published": "Tue, 15 Dec 2026 01:27:45 GMT",
+    "fetched_at": "2026-12-23T02:59:04.450336",
+    "menu_name": "牛カットステーキ丼",
+    "one_liner": "食べ応え抜群のカットステーキ"
+  },
+  {
+    "id": "7a9d9dae7fb1d6c3fd6c3e84c66859df",
+    "shop": "松屋",
+    "name": "松屋の殿堂入りメニュー「シュクメルリ鍋定食」が復活！2027年1月5日より発売、追いチーズやドリア風アレンジも - 旅とおでかけ 鉄道チャンネル",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiTVEzRjNJV1owby1FQnpxVXBGMnRHcGVBWDhTNVRDMGZlVlFuVUQ2VXlXTl",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiTVEzRjNJV1owby1FQnpxVXBGMnRHcGVBWDhTNVRDMGZlVlFuVUQ2VXlXTlBKZkJsSDZnMWkzSEVNcjZwa2FXTnctMXI?oc=5",
+    "category": "don",
+    "published": "Wed, 23 Dec 2026 01:19:59 GMT",
+    "fetched_at": "2026-12-23T02:59:05.045615",
+    "menu_name": "シュクメルリ鍋定食",
+    "one_liner": "復活した人気のニンニク香る絶品鍋"
+  },
+  {
+    "id": "066d84d20f5b3495bfc5ae6132d50ff9",
+    "shop": "かつや",
+    "name": "429円から！かつやの朝食がリニューアルしたよ。新登場のベーコンエッグ定食は要チェック！販売店舗も紹介するよ。 - 東京バーゲンマニア",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lVTgtVVcyck5uQ0lyVE1iQ3VVQzV5SjB0bU1XNFkydjdFZ3BLSElHYmlCZG",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lVTgtVVcyck5uQ0lyVE1iQ3VVQzV5SjB0bU1XNFkydjdFZ3BLSElHYmlCZGdXWFRjUGd0N0NscElKdDJPSndoU0lPckJEb1lBX1JV?oc=5",
+    "category": "don",
+    "published": "Sun, 22 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-23T02:59:09.449021",
+    "menu_name": "ベーコンエッグ定食",
+    "one_liner": "429円からの充実した朝食"
+  },
+  {
+    "id": "3091cc7bf52ee9cf5b96fbcf837ccb9c",
+    "shop": "バーミヤン",
+    "name": "バーミヤン、鮑/海老/ホタテ/イカなど海鮮たっぷりの「干鍋（海鮮汁なし火鍋）」発売 - グルメ Watch",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE90NmkzMGhCYTNPQkhsNkQzQ1hJM0t0TmFQNHdxcEJmOWVxbU9laTRpdmRMM2",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90NmkzMGhCYTNPQkhsNkQzQ1hJM0t0TmFQNHdxcEJmOWVxbU9laTRpdmRMM2VDNERSeDBVYjFTbWtnbVNrTHdTbnRCUFBVR2pPa3RFY1d4cVVzeHVWYlQxTGZNZlF6X29wd3c?oc=5",
+    "category": "family",
+    "published": "Tue, 22 Dec 2026 04:25:38 GMT",
+    "fetched_at": "2026-12-23T02:59:20.238064",
+    "menu_name": "干鍋（海鮮汁なし火鍋）",
+    "one_liner": "海鮮たっぷりの贅沢な汁なし火鍋"
   }
 ]
