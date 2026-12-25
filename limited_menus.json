@@ -108,18 +108,6 @@
     "one_liner": "週8で食べたい中毒性抜群のどんぶり"
   },
   {
-    "id": "7c947d93e029db45d2d2fa2bb4e8e607",
-    "shop": "吉野家",
-    "name": "吉野家「牛スンドゥブチゲ鍋膳」発売。牛肉とあさりの旨辛スープを最後まで熱々で（グルメ Watch） - Yahoo!ニュース",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1FbVJqdUV0bEdBY1J5TW1LMVUydElCbFU0anlBTzAzVEFLNGJTZ0U2YzhHbG",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FbVJqdUV0bEdBY1J5TW1LMVUydElCbFU0anlBTzAzVEFLNGJTZ0U2YzhHbGN2bTU2Z1pRZlFPb20xT050X1A4RTBieHREX3ZrdFJVWkdRdUd5TFpId1NFb2FVVG9QSnZ2MmlJb0J5a3ZCd29fTlBaMVNmakM1eG8?oc=5",
-    "category": "don",
-    "published": "Tue, 24 Nov 2026 02:43:00 GMT",
-    "fetched_at": "2026-11-25T05:06:09.516522",
-    "menu_name": "牛スンドゥブチゲ鍋膳",
-    "one_liner": "牛とあさりの旨辛熱々鍋"
-  },
-  {
     "id": "255da384b0347016da6aa5121138c4a5",
     "shop": "吉野家",
     "name": "【26日から】「これは朗報」吉野家、旨辛新作鍋が販売開始へ「冬ですがタオルを持ってご来店ください」 - au Webポータル",
@@ -610,18 +598,6 @@
     "fetched_at": "2026-11-30T03:48:32.169828",
     "menu_name": "新メニュー",
     "one_liner": "アプリ会員限定の割引でお得"
-  },
-  {
-    "id": "4e2e174d63ebcd2574629b831eae9b3e",
-    "shop": "魚べい",
-    "name": "魚べい・元気寿司、冬のフェア開催 本鮪大とろ1貫308円、蝦夷あわびや寒さわらも（食品産業新聞社ニュースWEB） - Yahoo!ニュース",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE84ZjROdGVVbGlQelNvRUpFS0RzU2NjSlQ4X2luYmVzci1RNWhLOTZYalR3eH",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84ZjROdGVVbGlQelNvRUpFS0RzU2NjSlQ4X2luYmVzci1RNWhLOTZYalR3eHpiTkZjR0pZdjYtWEo5c29nWGgyR2kweWZEQlZtc3FGT2xDZlc1RnRMNkNKTGJTOFZhSWY1empWVkU1UTg0dHBEX2F4b1dXOUFvYkE?oc=5",
-    "category": "sushi",
-    "published": "Tue, 24 Nov 2026 02:19:10 GMT",
-    "fetched_at": "2026-11-30T03:48:33.031158",
-    "menu_name": "冬のフェア",
-    "one_liner": "本鮪大とろや旬の食材を楽しむ冬のフェア"
   },
   {
     "id": "bdea55243032171fe80fe969513ad8a9",
@@ -2232,18 +2208,6 @@
     "one_liner": "1月下旬まで味わえる人気の限定シェイク"
   },
   {
-    "id": "0fa85a89fb5ab850cdeb2edd84613802",
-    "shop": "ケンタッキーフライドチキン",
-    "name": "ケンタッキー、激安きたーー！！期間限定のバカ安状態「何度もリピートしそう」「ちょうどいい量」神キャンペーン3選 - 千葉テレビ放送",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzQlhBRU0yWFJnVHdpSldkQVlqdlM1ME1RalVPeUdHampDb05rNXpaRFdqWD",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzQlhBRU0yWFJnVHdpSldkQVlqdlM1ME1RalVPeUdHampDb05rNXpaRFdqWDkyeEZkSXF1X0dFeUhaajBfTVdOazBRbEc1R3JYLXVxWmhQNmNiNjlCb0xv?oc=5",
-    "category": "burger",
-    "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-12-14T10:18:03.530479",
-    "menu_name": "ケンタッキーの期間限定メニュー",
-    "one_liner": "お得でちょうどいい期間限定の神キャンペーン"
-  },
-  {
     "id": "0791a3e314dd4ce74d0e080c9f486248",
     "shop": "ミスタードーナツ",
     "name": "ミスタードーナツ、“世界の料理を楽しむ”季節限定パイ登場 ビーフシチューを全粒粉入りのサクッと生地で味わう - 山陽新聞",
@@ -3706,5 +3670,125 @@
     "fetched_at": "2026-12-24T02:58:04.157732",
     "menu_name": "海老カツトマたまカレーうどん",
     "one_liner": "累計1200万食超えの人気シリーズ"
+  },
+  {
+    "id": "d097250e70f77695a3751c4e588c5020",
+    "shop": "スシロー",
+    "name": "スシロー、年末年始限定の『冬のごちそうセット』が登場 万博で好評を博したおトクな平日ランチ丼2種も展開中（オリコン） - Yahoo!ニュース",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZUXlhLVF2LWNGdVdNVFlzMnhzUFY1U0ZEN3N2c3U2MFVmRXdnVHdsSEdiT0",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZUXlhLVF2LWNGdVdNVFlzMnhzUFY1U0ZEN3N2c3U2MFVmRXdnVHdsSEdiT0xWYTAwUUFTV3lvdG5fend4NExDR3NTTjJzWDNVd2NvX19DYkFBYlhWVFg2SWtBWDNWQmJDdm9URFl0UWJOTXgzM3lKT0lpSnBQLWM?oc=5",
+    "category": "sushi",
+    "published": "Thu, 24 Dec 2026 08:37:37 GMT",
+    "fetched_at": "2026-12-25T02:48:38.043693",
+    "menu_name": "冬のごちそうセット",
+    "one_liner": "年末年始を彩る豪華な限定セット"
+  },
+  {
+    "id": "1226ad4d7595178861c1ff4927bc3384",
+    "shop": "くら寿司",
+    "name": "くら寿司「マインクラフト」キャンペーンを実施！世界観を表現した寿司/恵方巻を発売。ラバーチャームなどももらえる - グルメ Watch",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBNYy05MGxNNWc1R2l0TS1JMFBVd3lLUnZjZTc2Zmh0emlwME5UdnFPWVdPT0",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNYy05MGxNNWc1R2l0TS1JMFBVd3lLUnZjZTc2Zmh0emlwME5UdnFPWVdPT0FLN1dYYnh0SDJHblZtRTBjdlN6MjhBREFLNGliZnl6T3VYT1ZjZ3BncUZ5d3dVN3gzUzNvenc?oc=5",
+    "category": "sushi",
+    "published": "Wed, 23 Dec 2026 01:28:30 GMT",
+    "fetched_at": "2026-12-25T02:48:41.658632",
+    "menu_name": "マインクラフト寿司/恵方巻",
+    "one_liner": "マインクラフトの世界観を楽しめる限定寿司"
+  },
+  {
+    "id": "3b29b48a35f20d9e1219272b5c0b2fb8",
+    "shop": "魚べい",
+    "name": "魚べい・元気寿司、冬のフェア開催 本鮪大とろ1貫308円、蝦夷あわびや寒さわらも - 食品産業新聞社ニュースWEB",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE01TmRtOWczSEFEUmxiWUJ4NXNSc2htbF9FQ3RWam05MkhrMW9GUjd0WDA1bH",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01TmRtOWczSEFEUmxiWUJ4NXNSc2htbF9FQ3RWam05MkhrMW9GUjd0WDA1bHNLaHhTNkNuVmlhTVVxV3NtQ3Z1eEt0dlRCU3JmR19Ibg?oc=5",
+    "category": "sushi",
+    "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-25T02:48:44.430544",
+    "menu_name": "本鮪大とろ、蝦夷あわび、寒さわら",
+    "one_liner": "冬の味覚を堪能できる贅沢フェア"
+  },
+  {
+    "id": "0779e3650867cc0588f64f57daf22e22",
+    "shop": "魚べい",
+    "name": "【吉野家】冬の新作「牛スンドゥブチゲ鍋膳」発売、牛肉とあさりのダブルだしを使用 - au Webポータル",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBXOW9QcmRoUzkyM2tOcEx0NnExdHN5eDZrbFVQMFFOc1dxbW13Yi1majJHbz",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXOW9QcmRoUzkyM2tOcEx0NnExdHN5eDZrbFVQMFFOc1dxbW13Yi1majJHbzlOcml5LUdxbWJxSFExVWdBZ2FPX1FXMHVHOGJmUEk5VGhOSU51d1JEZGFRaGk5dTlkQ3dLZWlvNUh3?oc=5",
+    "category": "sushi",
+    "published": "Tue, 24 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-25T02:48:45.303425",
+    "menu_name": "牛スンドゥブチゲ鍋膳",
+    "one_liner": "牛とあさりの旨みが凝縮した冬の逸品"
+  },
+  {
+    "id": "756f560985d18666b64a5d7b6ed62fd7",
+    "shop": "マクドナルド",
+    "name": "【マクドナルド×鬼滅の刃】第2弾 全6商品、コラボパッケージ＆カップで登場 - オトナンサー",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE1aSTA1T3VqZWFXZmMzREhaeC10ZzlQV3M3d0hCSnpLUklRaDRDa29WWGlVUF",
+    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1aSTA1T3VqZWFXZmMzREhaeC10ZzlQV3M3d0hCSnpLUklRaDRDa29WWGlVUFoteE95RnU3Y2VLMFF5dDVWRFhzUTRB?oc=5",
+    "category": "burger",
+    "published": "Thu, 24 Dec 2026 20:45:49 GMT",
+    "fetched_at": "2026-12-25T02:48:45.788706",
+    "menu_name": "鬼滅の刃コラボ第2弾 全6商品",
+    "one_liner": "鬼滅の刃コラボ限定パッケージの全6商品"
+  },
+  {
+    "id": "e05c142261bf5202755e8847bbf07a40",
+    "shop": "マクドナルド",
+    "name": "「鬼滅の刃×マック」コラボ第2弾！新「ザク切りポテト&肉厚ビーフ 炭火焼き風焦がしたまねぎ」など、バーガーやドリンク全6商品が登場！2027年1月6日（水）より期間限定販売 - Infoseek",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5xemhaaUxvWDdvNmxaUEtIVFdIQzZ6OHZiWndYcmsyWkgtd2VtZ3dpRFEyZV",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xemhaaUxvWDdvNmxaUEtIVFdIQzZ6OHZiWndYcmsyWkgtd2VtZ3dpRFEyZVB4MGQ2Q0hXS29IZlBOOGlTNm4zbGlkN0Z6MWNaVThMeF93YktaSnpDLS1MR1lmcmVLa0ZtV3g3aTR3?oc=5",
+    "category": "burger",
+    "published": "Thu, 24 Dec 2026 19:00:00 GMT",
+    "fetched_at": "2026-12-25T02:48:46.466033",
+    "menu_name": "ザク切りポテト&肉厚ビーフ 炭火焼き風焦がしたまねぎ",
+    "one_liner": "炭火焼きの香ばしさとポテトの食感"
+  },
+  {
+    "id": "a5fc59d28e2d125949915ccef7e7686c",
+    "shop": "マクドナルド",
+    "name": "『鬼滅の刃』×「マクドナルド」コラボバーガー登場へ！ 禰豆子の“ごほうびソーダ”も新発売 - 千葉テレビ放送株式会社",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE85b1ltcnI4Qmd2SGp5cE83b0Z2ZkdqT24tNERNekYtRHlZWklPdHF3R2hMTm",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85b1ltcnI4Qmd2SGp5cE83b0Z2ZkdqT24tNERNekYtRHlZWklPdHF3R2hMTmFjNHFpWUc3Wl9LbWpnbVFvQW93c2ttY0tLRVEyVDBpYmJIck03bXZKNmRF?oc=5",
+    "category": "burger",
+    "published": "Thu, 24 Dec 2026 20:04:25 GMT",
+    "fetched_at": "2026-12-25T02:48:47.019220",
+    "menu_name": "『鬼滅の刃』コラボバーガー、禰豆子の“ごほうびソーダ”",
+    "one_liner": "鬼滅の刃とコラボした限定メニュー"
+  },
+  {
+    "id": "faf358801da086a0121be8d6562bc670",
+    "shop": "ドトールコーヒー",
+    "name": "【ドトールコーヒー】新メニュー登場へ 新作「ミラノサンドB」もラインナップ…一部は販売終了【一覧】 - 山陽新聞",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5xVHltaEdwV3JDR0hVeHlWTExYNHFiY3BmX2RSRlZOT01OTDIxelgtYnVsY2",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xVHltaEdwV3JDR0hVeHlWTExYNHFiY3BmX2RSRlZOT01OTDIxelgtYnVsY2sxUVdBM2NDanQtaFpHY3ZZMVc2anVsWlR1a2t4NVltTmUyaGxNV1c3Ml9nakM4bFZtdkZIY0ZUSDRrTGM?oc=5",
+    "category": "cafe",
+    "published": "Thu, 24 Dec 2026 02:38:27 GMT",
+    "fetched_at": "2026-12-25T02:48:57.255862",
+    "menu_name": "ミラノサンドB",
+    "one_liner": "新作登場、注目の新ミラノサンド"
+  },
+  {
+    "id": "566a9b8d6a618674634eecc0f1fc9a7a",
+    "shop": "松屋",
+    "name": "【松屋】「その日の気分で、ちょうどいい組み合わせを。」松屋 武蔵境南口店限定『今日の推しごはん。』 を販売開始 - ニコニコニュース",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFAwcGdBaWZuT1ZaSVFLemZNUjg3QzNEZlpDZzdnc2tWd1dOUk5kMDlIQTMyej",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwcGdBaWZuT1ZaSVFLemZNUjg3QzNEZlpDZzdnc2tWd1dOUk5kMDlIQTMyejNBb0pmY1BKQnE0bmxUbEZ6U3l5LUV0bFBPSm5fWEdDcUhZSVMyOWx0WWg0T3Z3dU5HdkNFbmx4OHJPbTJkV0cwM2c?oc=5",
+    "category": "don",
+    "published": "Fri, 25 Dec 2026 02:21:30 GMT",
+    "fetched_at": "2026-12-25T02:49:06.396190",
+    "menu_name": "今日の推しごはん。",
+    "one_liner": "気分で選べる最適な組み合わせ。"
+  },
+  {
+    "id": "572492c0be0060e9a6a61d8cc7b660c2",
+    "shop": "なか卯",
+    "name": "【きょうから】なか卯、3500円の福袋を数量限定販売 同額のお年玉クーポン＆限定グッズ入り - オリコンニュース",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4YlZMckZ6SGhIS1BEbTBuOXduVGRONGZBVUNoTkVEQl9Mb0tLWldWRmdBUU",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4YlZMckZ6SGhIS1BEbTBuOXduVGRONGZBVUNoTkVEQl9Mb0tLWldWRmdBUUR5U252YnJUTmJVQTJUMU04aUhGTlpTNjd6TzA?oc=5",
+    "category": "don",
+    "published": "Wed, 16 Dec 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-25T02:49:08.921930",
+    "menu_name": "3500円の福袋",
+    "one_liner": "同額クーポンと限定グッズ付きのお得な福袋"
   }
 ]
