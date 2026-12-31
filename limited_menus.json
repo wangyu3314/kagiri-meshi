@@ -1,65 +1,5 @@
 [
   {
-    "id": "f64b56dd505566964ca6d84248064f96",
-    "shop": "はま寿司",
-    "name": "はま寿司、中とろ1貫110円・国産真ふぐ2貫176円のフェア開催 鴨つくね軍艦やチョコパルフェも - 食品産業新聞社ニュースWEB",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wODVJZl9sdGs3aWNuR29EYy1XX3RrX3lycFhWeEVhZ1RNaW1sdUFrVFgtUn",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wODVJZl9sdGs3aWNuR29EYy1XX3RrX3lycFhWeEVhZ1RNaW1sdUFrVFgtUnhyeHRhSnM3WDhyWVRyQWRiZHl1WnRuSDRHT1Z6czlqTw?oc=5",
-    "category": "sushi",
-    "published": "Mon, 30 Nov 2026 02:01:51 GMT",
-    "fetched_at": "2026-11-30T03:48:29.572471",
-    "menu_name": "中とろ、国産真ふぐ、鴨つくね軍艦、チョコパルフェ",
-    "one_liner": "旬の贅沢ネタや冬の絶品フェア"
-  },
-  {
-    "id": "6aad5a1e613a9537154c519a1294601d",
-    "shop": "スターバックス",
-    "name": "スタバ、ケーキを味わうようなフラペチーノ新商品！「ストロベリー ルージュ フラペチーノ」を12月4日より販売（GAME Watch） - Yahoo!ニュース",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE54R2tiXzJyS3ZpYmFPcnN1V3E2VjhGX0tHaVVlX2FkWHVXelppdGtGeFBZeE",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54R2tiXzJyS3ZpYmFPcnN1V3E2VjhGX0tHaVVlX2FkWHVXelppdGtGeFBZeERWMVNRX3h5cE80ZkRyeUxhaUJ5WmpRSXJwdXR3aXVXSkRwUWI1QkNmY3lSNWhHaGs4dVFxaXJRb3dud3Z6dVVnQ0tXUGs0b2haTkU?oc=5",
-    "category": "cafe",
-    "published": "Mon, 30 Nov 2026 02:52:00 GMT",
-    "fetched_at": "2026-11-30T03:48:44.436176",
-    "menu_name": "ストロベリー ルージュ フラペチーノ",
-    "one_liner": "ケーキを味わうような贅沢な一杯"
-  },
-  {
-    "id": "59f3ee44519ee243a95d28ae7e836fb1",
-    "shop": "ミスタードーナツ",
-    "name": "『ミスタードーナツ』冬限定「雪降るポン・デ・ショコラ」2種を12・2から発売 生チョコクリーム×雪をイメージしたトッピング (オリコン) - Yahoo!ニュース",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPXzduNklvV2VUc2ZwSVUyWjRsY2tzZC1iaTdDOFZzUzZzOFE5Z1hQS2xkTH",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPXzduNklvV2VUc2ZwSVUyWjRsY2tzZC1iaTdDOFZzUzZzOFE5Z1hQS2xkTHVWRVAwTW5OUnBqdTZGaERfWk82N0RPbXRWTjVhTk5IOGhZdUFWd0JDOE1kZHk5MWdMNWRQS3k1NlJUeDdXWDZRTU5MV1JCaWV0djZmeDhrRDBUZzRQTHVWQjh3?oc=5",
-    "category": "cafe",
-    "published": "Mon, 30 Nov 2026 01:14:48 GMT",
-    "fetched_at": "2026-11-30T03:48:49.470644",
-    "menu_name": "雪降るポン・デ・ショコラ",
-    "one_liner": "生チョコと雪の食感を楽しむ冬限定ドーナツ"
-  },
-  {
-    "id": "bfd4271da0e1918e856f527a8a9a3912",
-    "shop": "丸亀製麵",
-    "name": "丸亀製麺×鬼滅の刃のキャンペーン実施！キャラクターをイメージした天ぷらが登場。うどん札やぷっくりシールプレゼントも - グルメ Watch",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFB1RmVNaEwwdHFxaWs3RmkwdmJLYjcwS1oteFVkVFc5NHNUUFNUNzJmd19qem",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1RmVNaEwwdHFxaWs3RmkwdmJLYjcwS1oteFVkVFc5NHNUUFNUNzJmd19qemxlaUhURHM2VnV5SDZZQ1E4aEdObFZud3p6T2RRdGxaN1RkOWg4dGFHLUJmdUFDd283VnRIblE?oc=5",
-    "category": "men",
-    "published": "Sun, 29 Nov 2026 15:00:00 GMT",
-    "fetched_at": "2026-11-30T03:49:12.328941",
-    "menu_name": "キャラクターをイメージした天ぷら",
-    "one_liner": "鬼滅キャラを再現した限定天ぷら"
-  },
-  {
-    "id": "80b753af5e2fe6665a53dd2b8288d1c1",
-    "shop": "はま寿司",
-    "name": "セブンイレブン、「ハイチュウ＜流星シャインマスカット味＞」を新発売！「架空のご褒美フルーツ」商品化 - GourmetBiz",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE0zcWJaSW9GaUU1RVZqWDkxMVY1MU5hUmVtUlUtUE1BMGJQZjhobmhUT3BBVz",
-    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0zcWJaSW9GaUU1RVZqWDkxMVY1MU5hUmVtUlUtUE1BMGJQZjhobmhUT3BBVzQxTkMwd19DR1Q0Nm90M3YtSWRDcHZ3?oc=5",
-    "category": "sushi",
-    "published": "Mon, 30 Nov 2026 02:31:24 GMT",
-    "fetched_at": "2026-12-01T11:17:18.148244",
-    "menu_name": "ハイチュウ＜流星シャインマスカット味＞",
-    "one_liner": "架空のご褒美フルーツを商品化"
-  },
-  {
     "id": "ae452a615868ea6676bc57d1feb2cfb1",
     "shop": "マクドナルド",
     "name": "12/15まで！【マクドナルド】期間限定！大人気商品がオトク♡「旨すぎてビックリ」「即リピ確定！」と話題です！ - TRILL",
@@ -360,18 +300,6 @@
     "one_liner": "3種の醤が香る濃厚な冬の味"
   },
   {
-    "id": "65b48b96fed8ec02f8556a85e4d8cfb4",
-    "shop": "はま寿司",
-    "name": "「厳選まぐろ中とろ」が今だけ100円（税込110円）！冬の味覚を堪能できる「国産 真ふぐ」も登場！「はま寿司の中とろ100円とふぐ祭り」開催！ - はま寿司",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95TTVXZGJ3dGNSdUo1UG1CTnQ3b3pjaHE1SlVLVHZXM0c3YVZYckJuS1RsSG",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95TTVXZGJ3dGNSdUo1UG1CTnQ3b3pjaHE1SlVLVHZXM0c3YVZYckJuS1RsSGhROFRHc21EbEttYVRzdjFyWmF2X0x4VGh5MmVXUHdyNG15aG1LVXJZSzRjLTJmdDFSYzg?oc=5",
-    "category": "sushi",
-    "published": "Mon, 30 Nov 2026 01:01:12 GMT",
-    "fetched_at": "2026-12-04T11:19:52.431193",
-    "menu_name": "厳選まぐろ中とろ、国産 真ふぐ",
-    "one_liner": "中とろ100円と旬の真ふぐを堪能"
-  },
-  {
     "id": "9b219f64e1392803fb570b715c783a51",
     "shop": "くら寿司",
     "name": "リラックマやすみっコぐらしがくら寿司に集結 限定メニュー＆「ビッくらポン！」で当たるフィギュアが登場（オリコン） - Yahoo!ニュース",
@@ -502,18 +430,6 @@
     "fetched_at": "2026-12-04T11:20:24.687808",
     "menu_name": "ハーゲンダッツ ストロベリーを使った限定スイーツ6品",
     "one_liner": "ハーゲンダッツ贅沢コラボの限定スイーツ"
-  },
-  {
-    "id": "7692b613d26089eddbb0db760e72cd77",
-    "shop": "ジョナサン",
-    "name": "ジョナサンで秋の期間限定ごほうびスイーツ「洋梨＆林檎」発売 - ウォーカープラス",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zNHNNcFl3OFJ1d1gzNTdHNWZfUUZTYkNEME5ReEl0Y1NSSlNvNW9lVGhaQU",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zNHNNcFl3OFJ1d1gzNTdHNWZfUUZTYkNEME5ReEl0Y1NSSlNvNW9lVGhaQUdXVHl0aFpHTHJ4SkdBLUJob3FjV3F0Y09DaG4zSGpMQ9IBWkFVX3lxTFBQRUpMWk1zcFI2eGhkWjZMeTQyQVpNWDQyMWpISVZWYlJPTUdZSS1vYV9Zazh6TXN3bWtuX2QzMkRjXy02X2hnbzlSMWhFa0tNYWVkT2ItR3djdw?oc=5",
-    "category": "family",
-    "published": "Sun, 29 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-12-04T11:20:24.688155",
-    "menu_name": "洋梨＆林檎",
-    "one_liner": "秋の味覚を堪能するごほうびスイーツ"
   },
   {
     "id": "fc6aeba027b8dc7e64f1f52077c4d87b",
@@ -3060,18 +2976,6 @@
     "one_liner": "美味すぎて無限に食べられるサイドメニュー"
   },
   {
-    "id": "4414b9a0119932e9142b361bb2d765e5",
-    "shop": "バーガーキング",
-    "name": "にんにく好き必見！ バーガーキングが「にんにく・ガーリックチーズバーガー」3種を期間限定発売 - 株式会社共同通信社",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4VmRiLVRUSFN5YzN1dHpJTjhYYzlOTmppck81UGE3MkhTUlJxc2UtaGxSeU",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4VmRiLVRUSFN5YzN1dHpJTjhYYzlOTmppck81UGE3MkhTUlJxc2UtaGxSeUY4Ulo3c3dZV3p6dEl3OWdtZ0NlOGZibjFUakdXOU5TMFBORF9CTmFuS19hWg?oc=5",
-    "category": "burger",
-    "published": "Sun, 29 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-12-29T04:28:29.127825",
-    "menu_name": "にんにく・ガーリックチーズバーガー",
-    "one_liner": "にんにくの旨味あふれる最強バーガー"
-  },
-  {
     "id": "9c965c0894612ada2f4c1f1bed0937c3",
     "shop": "ケンタッキーフライドチキン",
     "name": "「290円の新メニュー」をケンタッキーで注文してみた（進撃のグルメ） - エキスパート - Yahoo!ニュース",
@@ -3252,18 +3156,6 @@
     "one_liner": "SNSで話題の夢のような限定うどん"
   },
   {
-    "id": "d911a7fb73f686c91b790adc970aa07d",
-    "shop": "魚べい",
-    "name": "「モロゾフ」創立95周年記念！ポムポムプリンとのコラボレーション商品発売 - キャラクター情報サイト",
-    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiQkFVX3lxTE5uSUpidnExNXM4elJFU3Q3U1c5VW1aSFR4Y0NoQXI5YjNKNGVpSlk5OWVBU1",
-    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5uSUpidnExNXM4elJFU3Q3U1c5VW1aSFR4Y0NoQXI5YjNKNGVpSlk5OWVBU1lzNEgxRHAxM2F6bTBDZw?oc=5",
-    "category": "sushi",
-    "published": "Sun, 29 Nov 2026 08:00:00 GMT",
-    "fetched_at": "2026-12-30T03:06:04.191210",
-    "menu_name": "ポムポムプリンとのコラボレーション商品",
-    "one_liner": "モロゾフ95周年を記念した可愛いコラボスイーツ"
-  },
-  {
     "id": "ded096469febb9da8fb20b7a390fd5e5",
     "shop": "マクドナルド",
     "name": "『サムライマック』期間限定だったメニューが“14日間”復活 「炙り醤油風 たまごベーコンダブル肉厚ビーフ」夜マックで販売 - 山陽新聞",
@@ -3334,5 +3226,113 @@
     "fetched_at": "2026-12-30T03:06:49.530533",
     "menu_name": "2種類のラグーにペッパーステーキ",
     "one_liner": "冬にぴったりな濃厚肉メニュー"
+  },
+  {
+    "id": "65b48b96fed8ec02f8556a85e4d8cfb4",
+    "shop": "はま寿司",
+    "name": "「厳選まぐろ中とろ」が今だけ100円（税込110円）！冬の味覚を堪能できる「国産 真ふぐ」も登場！「はま寿司の中とろ100円とふぐ祭り」開催！ - はま寿司",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95TTVXZGJ3dGNSdUo1UG1CTnQ3b3pjaHE1SlVLVHZXM0c3YVZYckJuS1RsSG",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95TTVXZGJ3dGNSdUo1UG1CTnQ3b3pjaHE1SlVLVHZXM0c3YVZYckJuS1RsSGhROFRHc21EbEttYVRzdjFyWmF2X0x4VGh5MmVXUHdyNG15aG1LVXJZSzRjLTJmdDFSYzg?oc=5",
+    "category": "sushi",
+    "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-31T03:12:17.054764",
+    "menu_name": "厳選まぐろ中とろ、国産 真ふぐ",
+    "one_liner": "中とろ100円と旬の真ふぐを堪能"
+  },
+  {
+    "id": "f64b56dd505566964ca6d84248064f96",
+    "shop": "はま寿司",
+    "name": "はま寿司、中とろ1貫110円・国産真ふぐ2貫176円のフェア開催 鴨つくね軍艦やチョコパルフェも - 食品産業新聞社ニュースWEB",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wODVJZl9sdGs3aWNuR29EYy1XX3RrX3lycFhWeEVhZ1RNaW1sdUFrVFgtUn",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wODVJZl9sdGs3aWNuR29EYy1XX3RrX3lycFhWeEVhZ1RNaW1sdUFrVFgtUnhyeHRhSnM3WDhyWVRyQWRiZHl1WnRuSDRHT1Z6czlqTw?oc=5",
+    "category": "sushi",
+    "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-31T03:12:17.582366",
+    "menu_name": "中とろ、国産真ふぐ、鴨つくね軍艦、チョコパルフェ",
+    "one_liner": "旬の贅沢ネタを堪能できる限定フェア"
+  },
+  {
+    "id": "f63d19564979a773a8ee42b0169aff53",
+    "shop": "マクドナルド",
+    "name": "買いに行く前にチェック！マクドナルド新作メニューの攻略法—注目の新商品の全貌に迫る - www.abvmucet25.co.in",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE53R0F3Z09maTVWaW9RdU5WVHlJVnBFM1J2V09hZDhNM2ZLTVhWOXVqX19IRn",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53R0F3Z09maTVWaW9RdU5WVHlJVnBFM1J2V09hZDhNM2ZLTVhWOXVqX19IRnFzV3ZlZWpSbXZENnREbUNHdWNqT21OX19PTEo5RnBIYzJUSXJZcy02MHVfNXVsdEVNa1JaQl91elJTMGY2b2tiU2c?oc=5",
+    "category": "burger",
+    "published": "Sat, 19 Dec 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-31T03:12:23.175263",
+    "menu_name": "マクドナルド新作メニュー",
+    "one_liner": "注目の新作メニューを徹底攻略"
+  },
+  {
+    "id": "8654e11a448c80a38bab8234c300bd9a",
+    "shop": "ゼッテリア",
+    "name": "ゼッテリア、9日から期間限定で「紅はるかお芋フェア」を開催！濃厚な甘みを堪能できる紅はるかシェーキやパイなど5品が登場 - 山陽新聞",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE53RVd2dVBZN2hteDhZaWM5bGlkbjBDRUdtZ2JURUYwNVM0TklwSUJqQktHND",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53RVd2dVBZN2hteDhZaWM5bGlkbjBDRUdtZ2JURUYwNVM0TklwSUJqQktHNDlGYWotMWN6aEhhQnk3SHVoUzRwNU1UV0JnTEdWN21adEsxcG9LLXlQeWZBc1BaNHFvRVNvdlhXVXBR?oc=5",
+    "category": "burger",
+    "published": "Sun, 27 Dec 2026 06:31:16 GMT",
+    "fetched_at": "2026-12-31T03:12:28.246609",
+    "menu_name": "紅はるかお芋フェア",
+    "one_liner": "紅はるかの濃厚な甘みを堪能"
+  },
+  {
+    "id": "0836c06c1191cee9a3d159463f726582",
+    "shop": "スターバックス",
+    "name": "【スタバ新作】真っ赤なベリーがつややかに輝く！「ストロベリー ルージュ フラペチーノ」発売（ウォーカープラス） - Yahoo!ニュース",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5TVGFfTkVzWl9oSVhQQWQzeGZhX2x1NHM5U3hYV0tWSzY2UUdXOHFHcnVrRD",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TVGFfTkVzWl9oSVhQQWQzeGZhX2x1NHM5U3hYV0tWSzY2UUdXOHFHcnVrRDd6TTEtcXp3elZheTMxY1F2VTQ4cDBQM3Nfb1Z1TUoyZjhhNDc3TTgwSTF6VDRoTHZyM2d3RGI1VVBlTnN5YXg1dEdWSU9JX0VzOHc?oc=5",
+    "category": "cafe",
+    "published": "Wed, 02 Dec 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-31T03:12:30.883006",
+    "menu_name": "ストロベリー ルージュ フラペチーノ",
+    "one_liner": "真っ赤なベリーが輝く新作"
+  },
+  {
+    "id": "4a80fdbfc9314d65594955cc72c4f9c7",
+    "shop": "ミスタードーナツ",
+    "name": "「素通りできないな」ミスド『新作ドーナツ』12/2発売。もちもち生地に冬らしいトッピング - 朝日新聞",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LX3BkYlF1SVNZTjdHNERuZGhvX0hXemk4c3FHMW1iOHFJNEIxaG1uWlZqZ0",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LX3BkYlF1SVNZTjdHNERuZGhvX0hXemk4c3FHMW1iOHFJNEIxaG1uWlZqZ0RPT05PWVpBYTBwOWhaUHFLSmgwcmppOHFCNVA1WGdkY2Q1NA?oc=5",
+    "category": "cafe",
+    "published": "Wed, 02 Dec 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-31T03:12:36.092999",
+    "menu_name": "新作ドーナツ",
+    "one_liner": "もちもち生地と冬のトッピング"
+  },
+  {
+    "id": "425802f30689dfcd189778a8f25e7082",
+    "shop": "ミスタードーナツ",
+    "name": "ミスド、大好評の「ポン・デ・ショコラ」新作発売 雪をイメージした冬のドーナツ2種（おとなの週末） - Yahoo!ニュース",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE4yX1JjWjE5TklUOUMyVVRfRjJmMDBQVldORVNJZHc4blQ1RHZDOW5BQkRCcV",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yX1JjWjE5TklUOUMyVVRfRjJmMDBQVldORVNJZHc4blQ1RHZDOW5BQkRCcVRCYWtPbmNDa2JvOWZ5c3BRSndtTGRKSXlReGtSRFh0cVdabmctRzFVbUN3eTdpQV9YREJvSDBvNWJTYTY3MW8xbWdzQXg2SmFyWTA?oc=5",
+    "category": "cafe",
+    "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-31T03:12:36.588785",
+    "menu_name": "ポン・デ・ショコラ",
+    "one_liner": "雪をイメージした冬の新作ドーナツ"
+  },
+  {
+    "id": "0885908770210f52bbd6c40412d8b5cd",
+    "shop": "丸亀製麵",
+    "name": "ハーバーランドumieに『グルメ福袋』が集合。「銀だこ」「丸亀製麺」「モロゾフ」など、数量限定 - 神戸ジャーナル",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE5UTlN5ZHB2N2FyczRUN3dGcXIwSVdEMlVicDhVUl84RVpTc0VGN1duVnNIbV",
+    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5UTlN5ZHB2N2FyczRUN3dGcXIwSVdEMlVicDhVUl84RVpTc0VGN1duVnNIbVZ2MEFEekdVN0hRNWJNZC1jT0hyNzZn?oc=5",
+    "category": "men",
+    "published": "Wed, 30 Dec 2026 13:10:12 GMT",
+    "fetched_at": "2026-12-31T03:12:57.169519",
+    "menu_name": "グルメ福袋",
+    "one_liner": "人気飲食チェーンの限定福袋が集合"
+  },
+  {
+    "id": "bfd4271da0e1918e856f527a8a9a3912",
+    "shop": "丸亀製麵",
+    "name": "丸亀製麺×鬼滅の刃のキャンペーン実施！キャラクターをイメージした天ぷらが登場。うどん札やぷっくりシールプレゼントも - グルメ Watch",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFB1RmVNaEwwdHFxaWs3RmkwdmJLYjcwS1oteFVkVFc5NHNUUFNUNzJmd19qem",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1RmVNaEwwdHFxaWs3RmkwdmJLYjcwS1oteFVkVFc5NHNUUFNUNzJmd19qemxlaUhURHM2VnV5SDZZQ1E4aEdObFZud3p6T2RRdGxaN1RkOWg4dGFHLUJmdUFDd283VnRIblE?oc=5",
+    "category": "men",
+    "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+    "fetched_at": "2026-12-31T03:12:57.170913",
+    "menu_name": "キャラクターをイメージした天ぷら",
+    "one_liner": "鬼滅の刃コラボの限定天ぷら"
   }
 ]
